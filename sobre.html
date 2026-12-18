@@ -58,16 +58,17 @@
       <p class="big-lead">Minha mãe me criou sozinha, trabalhando como diarista.</p>
       <p>Cresci vendo ela cuidar da casa dos outros com o mesmo capricho que cuidava da nossa. Foi com ela que aprendi o valor do trabalho bem feito e o respeito por quem vive do próprio esforço.</p>
       <p>Talvez seja por isso que eu goste tanto de criar para pequenos negócios: eu sei o quanto cada cliente importa para quem está começando.</p>
-      <img class="st drag" src="s-flor-laranja.webp" alt="Sticker de flor" style="width:74px;right:-20px;top:-30px">
+      <img class="st drag hide-sm" src="s-flor-laranja.webp" alt="Sticker de flor" style="width:74px;right:-20px;top:-30px">
     </div>
   </div>
 </section>
 
 <style>
 .loves{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
-.love{border:0;text-align:left;border-radius:var(--r);padding:28px;min-height:230px;cursor:pointer;font:inherit;display:flex;flex-direction:column;justify-content:space-between;transition:transform .25s;position:relative}
+.love{border:0;color:#201717;-webkit-text-fill-color:currentColor;text-align:left;border-radius:var(--r);padding:28px;min-height:230px;cursor:pointer;font:inherit;display:flex;flex-direction:column;justify-content:space-between;transition:transform .25s;position:relative}
 .love:hover{transform:translateY(-6px) rotate(-1.2deg)}
 .love:nth-child(even):hover{transform:translateY(-6px) rotate(1.2deg)}
+.love.b-wine{color:#fff}
 .love b{font:700 clamp(30px,3vw,40px)/1 Oswald,sans-serif;text-transform:uppercase}
 .love .more{font-size:14px;opacity:.85}
 .love .back-t{display:none;font-size:17px;line-height:1.5}

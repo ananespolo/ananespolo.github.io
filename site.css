@@ -126,3 +126,6 @@ figure{margin:0}figcaption{font-size:14px;color:var(--mute);padding:12px 6px 2px
 @keyframes pop{0%{transform:scale(0) rotate(0)}25%{transform:scale(1.15) rotate(var(--rot))}70%{opacity:1}100%{transform:scale(.9) rotate(var(--rot)) translateY(-40px);opacity:0}}
 .top .nav{order:1}.top .theme{order:2}.top .menu-btn{order:3}
 
+
+/* iPhone: botões sem cor própria herdam a cor do texto (o Safari usa azul por padrão) */
+button{color:inherit}
