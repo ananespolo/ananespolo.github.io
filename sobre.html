@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minha história · Analu Nespolo</title>
+<meta name="claude:search" content="Página pessoal de uma designer: de onde ela vem, as pessoas que ama, o sonho de ser mãe, a primeira exposição de arte, os gatos e os hobbies, como estudar francês e viajar pela América Latina. Visual de papel com laranja, rosa e vinho, stickers ilustrados e cartões que viram ao toque.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link crossorigin="anonymous" referrerpolicy="no-referrer" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Poppins:wght@400;500;600&family=Raleway:wght@700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="case.css">
+<script>try{const t=localStorage.getItem("tema");if(t==="light"||t==="dark")document.documentElement.dataset.tema=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Analu Nespolo</a>
+    <button class="theme" type="button" aria-label="Trocar entre tema claro e escuro"><svg class="moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="currentColor"/></svg><svg class="sun" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+    <nav class="nav" id="menu" aria-label="Principal"><a href="index.html#projetos">Projetos</a><a href="sobre.html" aria-current="page">Minha história</a><a href="index.html#curriculo">Currículo</a><a class="btn" href="#contato">Fale comigo</a></nav>
+  </div>
+</header>
+
+<main id="conteudo">
+<style>
+.me{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:center}
+.me h1{font-size:clamp(64px,11vw,160px)}
+.me .pic{position:relative}.me .pic img.p{border-radius:200px 200px 48px 48px;box-shadow:var(--shadow);width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
+.hand{font:600 clamp(26px,3vw,36px)/1.2 Caveat,cursive;color:var(--acc)}
+@media(max-width:860px){.me{grid-template-columns:1fr}}
+</style>
+<section class="chero">
+  <div class="wrap me">
+    <div>
+      <a class="back" href="index.html">← Voltar para o início</a>
+      <h1 style="margin-top:10px">Oi, eu sou a Analu</h1>
+      <p class="lede">Designer, estudante de Administração, pintora iniciante, aprendiz de francês e nômade. Aqui eu conto o que não cabe no currículo: de onde eu venho, quem eu amo e o que me move.</p>
+      <p class="hand">Prazer, pode entrar!</p>
+    </div>
+    <div class="pic">
+      <img class="p" src="foto-1.webp" alt="Analu sorrindo ao ar livre, com o mar e as montanhas ao fundo" width="1000" height="1000">
+      <img class="st drag" src="s-pincel.webp" alt="Sticker de pincel" style="width:clamp(80px,9vw,130px);left:-30px;top:12%">
+      <img class="st drag" src="s-ana-coracao.webp" alt="Sticker da Analu dentro de um coração" style="width:clamp(100px,12vw,170px);right:-24px;bottom:-30px">
+    </div>
+  </div>
+</section>
+
+<nav class="toc" aria-label="Seções desta página"><div class="wrap">
+  <a href="#origem">De onde eu venho</a><a href="#amores">Meus amores</a><a href="#sonho">Um sonho</a><a href="#arte">Arte</a><a href="#gostos">Gostos e hobbies</a>
+</div></nav>
+
+<section class="band" id="origem">
+  <div class="wrap split">
+    <div class="reveal"><h2>De onde eu venho</h2></div>
+    <div class="card reveal" style="position:relative">
+      <p class="big-lead">Minha mãe me criou sozinha, trabalhando como diarista.</p>
+      <p>Cresci vendo ela cuidar da casa dos outros com o mesmo capricho que cuidava da nossa. Foi com ela que aprendi o valor do trabalho bem feito e o respeito por quem vive do próprio esforço.</p>
+      <p>Talvez seja por isso que eu goste tanto de criar para pequenos negócios: eu sei o quanto cada cliente importa para quem está começando.</p>
+      <img class="st drag" src="s-flor-laranja.webp" alt="Sticker de flor" style="width:74px;right:-20px;top:-30px">
+    </div>
+  </div>
+</section>
+
+<style>
+.loves{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.love{border:0;text-align:left;border-radius:var(--r);padding:28px;min-height:230px;cursor:pointer;font:inherit;display:flex;flex-direction:column;justify-content:space-between;transition:transform .25s;position:relative}
+.love:hover{transform:translateY(-6px) rotate(-1.2deg)}
+.love:nth-child(even):hover{transform:translateY(-6px) rotate(1.2deg)}
+.love b{font:700 clamp(30px,3vw,40px)/1 Oswald,sans-serif;text-transform:uppercase}
+.love .more{font-size:14px;opacity:.85}
+.love .back-t{display:none;font-size:17px;line-height:1.5}
+.love[aria-pressed=true] .front{display:none}.love[aria-pressed=true] .back-t{display:block}
+.heart{position:absolute;right:20px;top:18px;font-size:26px}
+</style>
+<section class="band glow-pink" id="amores">
+  <div class="wrap">
+    <div class="head2 reveal"><h2>Meus amores</h2><p class="sec-desc">Toque em cada cartão.</p></div>
+    <div class="loves">
+      <button class="love b-orange reveal" type="button" aria-pressed="false"><span class="front"><b>Minha mãe</b></span><span class="back-t">Minha maior referência. Tudo o que eu sou começa nela, e cada conquista minha também é dela.</span><span class="more front">Toque para ler</span></button>
+      <button class="love b-pink reveal" type="button" aria-pressed="false"><span class="front"><b>Minha irmã</b></span><span class="back-t">Minha parceira desde sempre. Crescemos juntas e dividimos tudo, das broncas aos sonhos.</span><span class="more front">Toque para ler</span></button>
+      <button class="love b-wine reveal" type="button" aria-pressed="false"><span class="front"><b>Meu marido</b></span><span class="back-t">Meu companheiro de vida e meu maior incentivador.</span><span class="more front">Toque para ler</span></button>
+      <button class="love b-pinkl reveal" type="button" aria-pressed="false"><span class="front"><b>Gohan e Salem</b></span><span class="back-t">Meus dois gatos. Enquanto eu viajo, eles moram com a minha irmã, que cuida deles pra mim.</span><span class="more front">Toque para ouvir</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="sonho">
+  <div class="wrap split">
+    <div class="reveal"><h2>Um sonho</h2></div>
+    <div class="card reveal" style="position:relative">
+      <p class="big-lead">Eu amo crianças e sonho em ser mãe.</p>
+      <p>Já perdi um bebê. É um capítulo da minha história que eu escolho contar, porque faz parte de quem eu sou. O sonho continua aqui, com o mesmo amor.</p>
+      <img class="st" src="s-estrela.webp" alt="" style="width:80px;right:-20px;bottom:-30px">
+    </div>
+  </div>
+</section>
+
+<section class="band glow" id="arte" style="--gx:70%;--gy:50%">
+  <div class="wrap">
+    <div class="grid g2" style="align-items:center">
+      <div class="reveal"><h2>Arte</h2>
+        <div class="card" style="margin-top:24px">
+          <p class="big-lead">Minha primeira exposição foi com a Escola Casa, Escola de Arte e Design.</p>
+          <p>Entrei no curso de Hand Paint perto da data da mostra. Tive só duas aulas, e mesmo assim apresentei dois mini quadros: uma silhueta no pôr do sol e duas pimentas vermelhas.</p>
+          <p class="mute" style="margin:0">Pintar à mão é o meu jeito de desacelerar, e muito do meu olhar de design vem daí.</p>
+        </div>
+      </div>
+      <figure class="fig reveal"><button class="zoom" aria-label="Ampliar a foto da exposição"><img src="foto-expo.webp" alt="Analu segurando os dois mini quadros na exposição" width="1000" height="1500" loading="lazy" style="aspect-ratio:4/5;object-fit:cover"></button><figcaption>Na exposição, com os dois mini quadros.</figcaption></figure>
+    </div>
+    <div class="grid g2" style="margin-top:24px;align-items:start">
+      <figure class="fig reveal"><button class="zoom" aria-label="Ampliar a foto da turma"><img src="expo-turma.webp" alt="A turma da Escola Casa reunida na noite da exposição, com taças na mão e quadros ao fundo" width="934" height="1400" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;object-position:50% 40%"></button><figcaption>A turma na noite da exposição.</figcaption></figure>
+      <figure class="fig reveal" style="position:relative"><button class="zoom" aria-label="Ampliar o quadro das maçãs"><img src="quadro-macas.webp" alt="Pequeno quadro com duas maçãs verdes, uma inteira e uma cortada, ao lado do papel com tinta verde" width="800" height="1067" loading="lazy" style="aspect-ratio:4/5;object-fit:cover"></button><figcaption>Maçãs verdes, pintadas em aula.</figcaption>
+        <img class="st drag" src="s-brilho-lilas-1.webp" alt="Sticker de brilho" style="width:64px;right:-16px;top:-24px"></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.likes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.like{background:var(--card);border-radius:28px;padding:24px;box-shadow:var(--shadow);transition:transform .25s}
+.like:hover{transform:rotate(-1deg) translateY(-4px)}
+.like h3{font:600 20px Poppins,sans-serif;text-transform:none;color:var(--title);margin-bottom:8px}
+.like p{margin:0;color:var(--mute);font-size:15px}
+.like .ico{font:700 34px/1 Oswald,sans-serif;color:var(--acc);display:block;margin-bottom:12px}
+.fr{margin-top:14px;min-height:44px;border:2px solid var(--ink);border-radius:99px;background:none;color:var(--ink);font:600 14px Poppins,sans-serif;padding:0 16px;cursor:pointer}
+.trip{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+</style>
+<section class="band" id="gostos">
+  <div class="wrap">
+    <div class="head2 reveal"><h2>Gostos e hobbies</h2></div>
+    <div class="likes">
+      <article class="like reveal"><span class="ico">FR</span><h3>Francês por hobby</h3><p>Estudo francês só porque amo a língua.</p><button class="fr" type="button" id="fr">Dizer oi em francês</button></article>
+      <article class="like reveal"><span class="ico">✎</span><h3>Pintura à mão</h3><p>Tela, tinta e paciência. É onde eu me desligo de tudo.</p></article>
+      <article class="like reveal"><span class="ico">▶</span><h3>Séries</h3><p>Emily em Paris é a minha favorita. Paris, moda e um pouco de francês de brinde.</p></article>
+      <article class="like reveal"><span class="ico">♥</span><h3>Crianças e animais</h3><p>Amo crianças e qualquer bicho, principalmente meus gatos, o Gohan e o Salem.</p></article>
+      <article class="like reveal" style="grid-column:1/-1"><span class="ico">✈</span><h3>Nômade, por enquanto</h3><p>Neste momento estou viajando pela América Latina e trabalhando de onde estiver.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band glow contact" id="contato" style="--gx:28%;--gy:30%">
+  <div class="wrap">
+    <div><h2>Vamos conversar?</h2>
+      <div class="card" style="margin-top:28px"><p>Agora que você me conhece um pouco mais, me conta sobre você! Estou aberta a projetos como freelancer e a oportunidades em UX/UI e design de marca.</p>
+        <div class="mail-row"><span class="mail">analuizanespolo@gmail.com</span><button class="btn" type="button" data-copy="analuizanespolo@gmail.com">Copiar e-mail</button></div>
+        <div class="mail-row"><a class="btn li" href="https://www.linkedin.com/in/ananespolo-ux/" rel="noopener noreferrer">Mandar mensagem no LinkedIn</a></div>
+        <div class="mail-row"><a class="btn alt" href="index.html#projetos">Ver meus projetos</a><a class="btn alt" href="https://www.linkedin.com/in/ananespolo-ux/" rel="noopener noreferrer">Ver meu perfil</a></div></div></div>
+    <div style="position:relative;min-height:340px"><img class="st drag" src="s-ana-oval.webp" alt="Sticker da Analu sorrindo" style="width:min(80%,300px);left:50%;top:50%;margin:-180px 0 0 -150px"></div>
+  </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap"><span>© 2026 Analu Nespolo</span><span>Brand &amp; UX/UI Designer · Design com estratégia de negócio</span></div></footer>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="site.js"></script>
+<script>
+{
+  document.querySelectorAll('.love').forEach(b => b.addEventListener('click', () => {
+    const on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', on);
+    if (on && b.textContent.includes('Gohan')) say('Miau! (Gohan e Salem mandam um oi)');
+  }));
+  const hi = ['Bonjour ! Je m’appelle Analu.', 'Enchantée !', 'Ravie de vous rencontrer !']; let i = 0;
+  document.getElementById('fr').addEventListener('click', () => say(hi[i++ % hi.length]));
+}
+</script>
+</body>
+</html>

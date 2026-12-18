@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analu Nespolo · Brand & UX/UI Designer</title>
+<meta name="claude:search" content="Portfólio de uma designer de marca e de interfaces, com dois estudos de caso de pequenos negócios de alimentação: uma cafeteria e uma marmitaria. Visual de papel amassado com laranja, rosa e vinho, títulos condensados e stickers ilustrados que dá para arrastar. Tem sobre mim, currículo, projetos, depoimento e contato.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link crossorigin="anonymous" referrerpolicy="no-referrer" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Poppins:wght@400;500;600&family=Raleway:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<script>try{const t=localStorage.getItem("tema");if(t==="light"||t==="dark")document.documentElement.dataset.tema=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Analu Nespolo</a>
+    <button class="theme" type="button" aria-label="Trocar entre tema claro e escuro"><svg class="moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="currentColor"/></svg><svg class="sun" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+    <nav class="nav" id="menu" aria-label="Principal">
+      <a href="#projetos">Projetos</a><a href="#sobre">Sobre mim</a><a href="sobre.html">Minha história</a><a href="#curriculo">Currículo</a><a class="btn" href="#contato">Fale comigo</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+<!-- CAPA -->
+<style>
+.hero{margin-top:-72px;padding-top:72px;min-height:min(100svh,920px);display:grid;place-items:center;overflow:hidden}
+.hero .wrap{text-align:center;position:relative;z-index:2;padding-block:80px 120px}
+.hero h1{font-size:clamp(60px,17vw,240px);line-height:.85}
+@media(max-width:700px){.hero .wrap{padding-bottom:230px}.hero .st{width:var(--sm)!important;left:var(--l,auto)!important;right:var(--rr,auto)!important;top:var(--t,auto)!important;bottom:var(--b,auto)!important}.about .tags{height:auto;display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.about .tags .tag{position:static!important}}
+.hero .sub{font:400 clamp(16px,2vw,22px) Poppins,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);margin:10px 0 26px}
+.hero .lede{margin:0 auto 30px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.hint{display:inline-flex;gap:10px;align-items:center;margin-top:34px;font-size:14px;color:var(--mute)}
+.hint button{background:none;border:0;color:var(--acc);font:600 14px Poppins,sans-serif;text-decoration:underline;cursor:pointer;min-height:44px}
+</style>
+<section class="hero" data-play aria-label="Apresentação">
+  <img class="st drag" src="s-pincel.webp" alt="Sticker de pincel" style="--sm:58px;--l:3%;--t:84px;width:clamp(80px,10vw,150px);left:6%;top:16%;--r2:-10deg">
+  <img class="st drag" src="s-ana-oval.webp" alt="Sticker da Analu sorrindo" style="--sm:110px;--l:6%;--b:28px;width:clamp(110px,13vw,200px);left:3%;top:44%">
+  <img class="st drag hide-sm" src="s-estrela.webp" alt="Sticker de estrela" style="width:clamp(70px,7vw,110px);left:22%;bottom:10%">
+  <img class="st drag" src="s-cafe.webp" alt="Sticker de xícara de café" style="--sm:70px;--l:40%;--b:40px;width:clamp(70px,7vw,110px);left:8%;bottom:6%">
+  <img class="st drag" src="s-ana-arco.webp" alt="Sticker da Analu num arco lilás" style="--sm:104px;--rr:6%;--b:20px;width:clamp(100px,11vw,165px);right:1.5%;top:30%">
+  <img class="st drag bob" src="s-brilho-lilas-1.webp" alt="Sticker de brilho" style="--sm:44px;--rr:5%;--t:90px;width:clamp(44px,4.5vw,70px);right:20%;top:12%">
+  <img class="st drag hide-sm" src="s-lampada.webp" alt="Sticker de lâmpada" style="width:clamp(80px,8vw,120px);right:14%;bottom:12%">
+  <img class="st drag hide-sm" src="s-asterisco-lilas.webp" alt="Sticker de asterisco" style="width:clamp(50px,5vw,80px);right:4%;bottom:26%">
+  <img class="st drag hide-sm" src="s-flor-laranja.webp" alt="Sticker de flor" style="width:clamp(50px,5vw,80px);left:30%;top:14%">
+  <div class="wrap">
+    <h1>Portfólio</h1>
+    <p class="sub">Brand &amp; UI/UX Design</p>
+    <p class="lede">Sou a Analu Nespolo. Crio marcas e experiências digitais para pequenos negócios, unindo design e estratégia de negócio.</p>
+    <div class="ctas"><a class="btn" href="#projetos">Ver projetos</a><a class="btn alt" href="#contato">Fale comigo</a></div>
+    <p class="hint">Psiu: os stickers se mexem. Arraste e bagunce à vontade. <button type="button" data-tidy>Arrumar</button></p>
+  </div>
+</section>
+
+<!-- SOBRE MIM -->
+<style>
+.about{--gx:22%;--gy:22%}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:end}
+.about h2{color:#fff;position:relative}
+.about .tags{position:relative;height:0}
+.about .tags .tag{position:absolute}
+.about .card{margin-top:30px}
+.about .name{font:600 clamp(22px,2.4vw,28px) Poppins,sans-serif;color:var(--acc);margin-bottom:14px}
+.about .pic{position:relative}.about .pic img.ph{border-radius:48px;box-shadow:var(--shadow);aspect-ratio:5/6;object-fit:cover;width:100%}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band glow about" id="sobre">
+  <div class="wrap">
+    <div class="reveal">
+      <h2>Sobre mim</h2>
+      <div class="tags" aria-hidden="true">
+        <span class="tag t-pinkl" style="left:min(50%,420px);top:-178px;rotate:-5deg">UI/UX</span>
+        <span class="tag t-pink" style="left:2%;top:-14px;rotate:4deg">Design</span>
+        <span class="tag t-wine" style="right:4%;top:4px;rotate:-4deg">Criatividade</span>
+      </div>
+      <div class="card">
+        <p class="name">Analu Nespolo, 21 anos</p>
+        <p>Sou designer de marca e de interfaces e ajudo pequenos negócios a terem marcas e experiências digitais que fazem sentido e geram resultado.</p>
+        <p>Estou no 6º semestre de Administração, então olho cada projeto além da estética: o que a marca precisa comunicar, com quem fala e como o design facilita a venda.</p>
+        <p>Comecei com identidades, rótulos e embalagens para negócios de alimentação. Venho das artes e da pintura em tela, e hoje me aprofundo em UX/UI pela formação Google UX Design.</p>
+        <p class="small" style="color:var(--acc);margin:18px 0 10px">O que eu faço</p>
+        <ul class="chips"><li>Identidade visual e branding</li><li>Embalagens e rótulos</li><li>Peças para redes sociais</li><li>UX/UI para sites e apps</li></ul>
+        <a class="btn" href="sobre.html" style="margin-top:22px">Conhecer minha história</a>
+      </div>
+    </div>
+    <div class="pic reveal">
+      <img class="ph" src="foto-1.webp" alt="Analu sorrindo ao ar livre, com o mar e as montanhas ao fundo" width="1000" height="1000" loading="lazy">
+      <img class="st drag" src="s-brilho-laranja.webp" alt="Sticker de brilho laranja" style="width:70px;right:-14px;top:-24px">
+    </div>
+  </div>
+</section>
+
+<!-- CURRÍCULO -->
+<style>
+.cv .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(16px,2vw,24px)}
+.cv .photo img{border-radius:140px 140px 40px 40px;height:100%;object-fit:cover;object-position:50% 22%;box-shadow:var(--shadow)}
+.cv .items{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(14px,2vw,24px)}
+.cv dl{margin:0}.cv dt{font-weight:600;line-height:1.35}.cv dd{margin:2px 0 14px;font-size:14px}
+.cv .full{grid-column:1/-1}
+.cv .b-wine .chips{margin-bottom:16px}.cv .b-wine h4{margin:0 0 8px;font-size:16px}
+@media(max-width:860px){.cv .wrap{grid-template-columns:1fr}.cv .photo img{max-height:440px;width:100%}}
+</style>
+<section class="band cv" id="curriculo" aria-labelledby="cv-t">
+  <h2 id="cv-t" class="wrap" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Currículo</h2>
+  <div class="wrap">
+    <div class="photo reveal"><img src="foto-3.webp" alt="Analu sorrindo, de óculos e jaqueta marrom" width="800" height="1979" loading="lazy"></div>
+    <div class="items">
+      <article class="bento b-orange reveal"><h3>Educação</h3><dl>
+        <dt>Administração · Universidade Cruzeiro do Sul</dt><dd>Bacharelado, 6º semestre · desde 2024</dd>
+        <dt>Formação Google UX Design</dt><dd>Em andamento · Foundations of UX Design e Start the UX Design Process concluídos</dd>
+        <dt>Hand Paint · Escola Casa, Escola de Arte e Design</dt><dd>Junho a outubro de 2026</dd>
+        <dt>Inglês · Rockfeller Language Center</dt><dd>2026</dd></dl></article>
+      <article class="bento b-pink reveal"><h3>Experiência</h3><dl>
+        <dt>Ananesp · Brand &amp; UX/UI Design</dt><dd>Dezembro de 2026 até hoje</dd>
+        <dt>O Farol e Luciana · Comida de mãe</dt><dd>Identidade visual, manual da marca e sites · 2026</dd>
+        <dt>Atendimento e gestão documental</dt><dd>Registro de Imóveis de Guaratuba e de Matinhos · 2024 a 2025. Jornada do cliente, fluxos e linguagem simples</dd></dl></article>
+      <article class="bento b-pinkl reveal"><h3>Contato</h3><dl>
+        <dt>analuizanespolo@gmail.com</dt><dd>E-mail</dd>
+        <dt><a href="https://www.linkedin.com/in/ananespolo-ux/" rel="noopener noreferrer">linkedin.com/in/ananespolo-ux</a></dt><dd>LinkedIn</dd>
+        <dt>Aberta a freelas</dt><dd>e a oportunidades em UX/UI e design de marca</dd></dl></article>
+      <article class="bento b-wine reveal"><h3>Skills, apps e idiomas</h3>
+        <h4>Skills</h4><ul class="chips"><li>Identidade visual e branding</li><li>Embalagens e rótulos</li><li>Redes sociais</li><li>UX/UI</li><li>Pesquisa com usuários</li><li>Arquitetura da informação</li><li>Prototipagem</li><li>Estratégia de negócio</li><li>Marketing</li></ul>
+        <h4>Apps</h4><ul class="chips"><li>Figma</li><li>Canva</li><li>Adobe Express</li><li>Claude</li><li>Nano Banana</li></ul>
+        <h4>Idiomas</h4><ul class="chips"><li>Português nativo</li><li>Inglês intermediário</li><li>Espanhol básico</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROJETOS -->
+<style>
+.projects .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:40px}
+.proj{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center;text-decoration:none;color:inherit;position:relative;margin-bottom:32px;transition:transform .3s}
+.proj:hover{transform:translateY(-4px) rotate(-.4deg)}
+.proj .pv{border-radius:24px;overflow:hidden}.proj .pv img{transition:transform .6s;width:100%}
+.proj:hover .pv img{transform:scale(1.05)}
+.proj .meta{font-size:14px;color:var(--mute);margin:14px 0 6px}
+.proj h3{font-size:clamp(40px,5vw,64px);color:var(--title)}
+.proj .tags{display:flex;flex-wrap:wrap;gap:8px}.proj .tags .tag{font-size:15px;padding:8px 16px}
+.proj .go{margin-top:20px}
+.proj.flip .pv{order:2}
+@media(max-width:860px){.proj{grid-template-columns:1fr}.proj.flip .pv{order:0}}
+</style>
+<section class="band projects" id="projetos">
+  <div class="wrap">
+    <div class="head"><h2 class="reveal">Projetos</h2><p class="lede mute reveal" style="margin:0;max-width:24em">Dois casos reais de negócios de alimentação, do conceito ao site no ar.</p></div>
+    <a class="proj card reveal" href="farol.html">
+      <div class="pv"><img src="f-flatlay.webp" alt="Papelaria e embalagens azul-marinho da cafeteria O Farol: copo, cartões, selos e caixa" width="998" height="543" loading="lazy"></div>
+      <div><div class="tags"><span class="tag t-orange">Identidade visual</span><span class="tag t-pink">Manual da marca</span><span class="tag t-wine">Site</span><span class="tag t-pinkl">Marketing</span></div>
+        <p class="meta">Cafeteria &amp; confeitaria · Guaratuba, PR · 2026</p><h3>O Farol</h3>
+        <p>Identidade visual completa, manual da marca de 19 páginas, site no ar e uma ação de marketing com fotos dos clientes.</p>
+        <span class="btn go">Ver estudo de caso</span></div>
+      <img class="st" src="s-cafe.webp" alt="" style="width:96px;right:-14px;top:-40px;rotate:8deg">
+    </a>
+    <a class="proj card flip reveal" href="luciana.html">
+      <div class="pv browser"><div class="bar"><i></i><i></i><i></i><span>luciana · comida de mãe</span></div><img src="luc-d-inicio.webp" alt="Página inicial do site da marmitaria Luciana com o retrato ilustrado dela" width="1440" height="900" loading="lazy"></div>
+      <div><div class="tags"><span class="tag t-orange">Identidade visual</span><span class="tag t-pink">Site de pedidos</span></div>
+        <p class="meta">Marmitaria · Matinhos, PR · 2026</p><h3>Luciana · Comida de mãe</h3>
+        <p>Uma marca que coloca o rosto de quem cozinha no centro, e um site em que o pedido vira um bilhete pronto para o WhatsApp.</p>
+        <span class="btn go">Ver estudo de caso</span></div>
+      <img class="st" src="s-flor-laranja.webp" alt="" style="width:80px;left:-20px;top:-30px">
+    </a>
+  </div>
+</section>
+
+<!-- IA -->
+<style>
+.ai .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:36px}
+.ai .tool{transition:transform .25s;cursor:default}.ai .tool:hover{transform:translateY(-6px) rotate(-1.5deg)}
+.ai .tool:nth-child(even):hover{transform:translateY(-6px) rotate(1.5deg)}
+@media(max-width:860px){.ai .head{grid-template-columns:1fr}}
+</style>
+<section class="band ai" aria-labelledby="ia-t">
+  <div class="wrap">
+    <div class="head"><h2 id="ia-t" class="reveal">Como eu trabalho com IA</h2><p class="lede reveal" style="margin:0">Uso IA abertamente, como parte do processo. Ela acelera a produção e me deixa testar mais caminhos. O olhar de design e as decisões continuam sendo meus.</p></div>
+    <div class="grid g4">
+      <article class="bento b-orange tool reveal"><h3>Figma</h3><p>Onde o sistema nasce e mora: logo, componentes, selos e as folhas de exportação.</p></article>
+      <article class="bento b-pink tool reveal"><h3>Claude</h3><p>Parceiro de pesquisa, texto, revisão do manual e código dos sites. Conectado ao Figma.</p></article>
+      <article class="bento b-pinkl tool reveal"><h3>Nano Banana</h3><p>Ilustrações, stickers e mockups de apresentação gerados a partir dos arquivos da marca.</p></article>
+      <article class="bento b-wine tool reveal"><h3>Eu</h3><p>O conceito, as regras, cada escolha de cor e de texto, e a decisão do que fica e do que sai.</p></article>
+    </div>
+    <img class="st drag" src="s-lampada.webp" alt="Sticker de lâmpada" style="width:clamp(70px,8vw,110px);right:6%;top:60px">
+  </div>
+</section>
+
+<!-- DEPOIMENTO -->
+<style>
+.quote .card{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,56px)}
+.quote .q{font:700 120px/0.6 Oswald,sans-serif;color:var(--acc);height:56px;display:block}
+.quote .main{font:600 clamp(20px,2.3vw,28px)/1.35 Poppins,sans-serif}
+.quote .who{display:flex;align-items:center;gap:12px;margin-top:22px}
+.quote .who b{display:grid;place-items:center;flex:none;width:48px;height:48px;aspect-ratio:1;line-height:1;border-radius:50%;background:var(--wine);color:#fff;font:700 22px Oswald,sans-serif}
+@media(max-width:860px){.quote .card{grid-template-columns:1fr}}
+</style>
+<section class="band glow-pink quote" aria-labelledby="dep-t">
+  <div class="wrap">
+    <figure class="card reveal">
+      <span class="tag t-wine" style="position:absolute;top:-20px;left:32px;rotate:-4deg" id="dep-t">Depoimento</span>
+      <div><span class="q" aria-hidden="true">“</span><blockquote class="main" style="margin:0">Acompanhei de pertinho a construção dessa marca e a capacidade da Ana em se adaptar, se reinventar e manter a criatividade viva no meio disso tudo.</blockquote>
+        <figcaption class="who"><b aria-hidden="true">M</b><span><strong style="color:var(--ink)">Marcos</strong><br>Acompanhou de perto a construção da marca O Farol</span></figcaption></div>
+      <div class="mute"><p>Em poucos dias a Ana descobriu que o Claude pode ser um parceiro promissor, que ao conectar ele ao Figma e ao Nano Banana, sua capacidade é multiplicada e que todas essas ferramentas juntas, na mão certa, podem gerar resultados incríveis.</p>
+        <p>Com a identidade visual em mãos, ela rapidamente criou um site para o café, mesmo sem nunca ter programado na vida.</p>
+        <p>Entendendo sobre UX e pensando no que o usuário sente ao acessar o site, que informações ele busca, quais as dores e desejos, ela construiu algo realmente útil, não apenas uma homepage bonita.</p></div>
+      <img class="st drag" src="s-ana-oval.webp" alt="Sticker da Analu" style="width:clamp(80px,8vw,110px);right:-24px;top:-96px">
+    </figure>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="band glow contact" id="contato" style="--gx:28%;--gy:30%">
+  <div class="wrap">
+    <div>
+      <h2 class="reveal">Vamos conversar?</h2>
+      <div class="card reveal" style="margin-top:28px">
+        <p>Estou aberta a projetos como freelancer e a oportunidades em UX/UI e design de marca. Tem um negócio que precisa de uma marca com propósito? Me manda uma mensagem!</p>
+        <div class="mail-row"><span class="mail">analuizanespolo@gmail.com</span><button class="btn" type="button" data-copy="analuizanespolo@gmail.com">Copiar e-mail</button></div>
+        <div class="mail-row"><a class="btn li" href="https://www.linkedin.com/in/ananespolo-ux/" rel="noopener noreferrer">Mandar mensagem no LinkedIn</a></div>
+        <div class="mail-row"><a class="btn alt" href="mailto:analuizanespolo@gmail.com">Abrir no app de e-mail</a><a class="btn alt" href="https://www.linkedin.com/in/ananespolo-ux/" rel="noopener noreferrer">Ver meu perfil</a></div>
+      </div>
+    </div>
+    <div style="position:relative;min-height:340px" class="reveal">
+      <img class="st drag" src="s-ana-coracao.webp" alt="Sticker da Analu dentro de um coração" style="width:min(100%,380px);left:50%;top:50%;margin:-170px 0 0 -190px">
+      <img class="st drag bob" src="s-estrela.webp" alt="Sticker de estrela" style="width:84px;right:6%;bottom:0">
+      <img class="st drag" src="s-brilho-lilas-1.webp" alt="Sticker de brilho" style="width:60px;left:4%;top:4%">
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap"><span>© 2026 Analu Nespolo</span><span>Brand &amp; UX/UI Designer · Design com estratégia de negócio</span></div></footer>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="site.js"></script>
+</body>
+</html>
