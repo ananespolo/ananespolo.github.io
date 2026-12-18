@@ -47,8 +47,8 @@
   $$('.drag').forEach(s => {
     s.tabIndex = 0; s.setAttribute('role', 'button');
     s.setAttribute('aria-label', (s.alt || 'Sticker') + '. Arraste ou use as setas para mover');
-    s.dataset.x = 0; s.dataset.y = 0;
-    const move = (x, y) => { s.dataset.x = x; s.dataset.y = y; s.style.translate = `${x}px ${y}px`; };
+    s.dataset.x = 0; s.dataset.y = 0; s.dataset.ox = 0; s.dataset.oy = 0;
+    const move = (x, y) => { s.dataset.x = x; s.dataset.y = y; s.dataset.moved = 1; s.style.translate = `${x + +s.dataset.ox}px ${y + +s.dataset.oy}px`; };
     s.addEventListener('pointerdown', e => {
       e.preventDefault(); s.setPointerCapture(e.pointerId); s.classList.add('grabbing');
       const sx = e.clientX - s.dataset.x, sy = e.clientY - s.dataset.y;
@@ -62,7 +62,7 @@
     });
   });
   $$('[data-tidy]').forEach(b => b.addEventListener('click', () => {
-    $$('.drag').forEach(s => { s.style.transition = calm ? 'none' : 'translate .5s cubic-bezier(.3,1.5,.5,1)'; s.dataset.x = s.dataset.y = 0; s.style.translate = '0 0'; setTimeout(() => s.style.transition = '', 600); });
+    $$('.drag').forEach(s => { s.style.transition = calm ? 'none' : 'translate .5s cubic-bezier(.3,1.5,.5,1)'; s.dataset.x = s.dataset.y = 0; delete s.dataset.moved; s.style.translate = `${s.dataset.ox}px ${s.dataset.oy}px`; setTimeout(() => s.style.transition = '', 600); });
     say('Tudo no lugar de novo ✦');
   }));
 
@@ -129,4 +129,69 @@
       window.say?.(next === 'dark' ? 'Tema escuro ligado' : 'Tema claro ligado');
     });
   });
+}
+
+// stickers nunca em cima de texto: se a posição original cobre alguma letra,
+// o sticker procura o lugar livre mais perto; se não houver, fica escondido
+{
+  const stickers = [...document.querySelectorAll('img.st')];
+  const lag = el => (el.closest('.reveal:not(.in)') && !matchMedia('(prefers-reduced-motion: reduce)').matches) ? 28 : 0;
+  const hit = (a, b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
+  const textRects = box => {
+    const out = [], w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), rg = document.createRange();
+    let n;
+    while ((n = w.nextNode())) {
+      if (!n.textContent.trim()) continue;
+      const el = n.parentElement;
+      if (!el || el.closest('.st,.toast,script,style,[hidden]')) continue;
+      rg.selectNodeContents(n);
+      const g = lag(el);
+      for (const q of rg.getClientRects()) {
+        if (q.width < 2 || q.height < 2) continue;
+        const r = { left: q.left - 8, right: q.right + 8, top: q.top - g - 6, bottom: q.bottom - g + 6 };
+        if (hit(r, box)) out.push(r);
+      }
+    }
+    const bar = document.querySelector('.top');
+    if (bar && scrollY < 5) { const q = bar.getBoundingClientRect(); out.push({ left: -1e4, right: 1e4, top: q.top - 1e4, bottom: q.bottom + 8 }); }
+    document.querySelectorAll('button:not(.st),input,select,textarea,.btn').forEach(el => {
+      const q = el.getBoundingClientRect(), g = lag(el);
+      if (q.width && hit(q, box)) out.push({ left: q.left - 6, right: q.right + 6, top: q.top - g - 6, bottom: q.bottom - g + 6 });
+    });
+    return out;
+  };
+  const place = s => {
+    if (s.dataset.moved || s.classList.contains('grabbing')) return;
+    s.dataset.ox = s.dataset.oy = 0; s.style.translate = ''; s.style.visibility = '';
+    if (getComputedStyle(s).display === 'none') return;
+    const q = s.getBoundingClientRect(), g = lag(s);
+    if (!q.width) return;
+    const bob = s.classList.contains('bob') ? 11 : 0;
+    const r = { left: q.left, right: q.right, top: q.top - g - bob, bottom: q.bottom - g + bob };
+    const R = 280, vw = document.documentElement.clientWidth;
+    const area = { left: r.left - R, right: r.right + R, top: r.top - R, bottom: r.bottom + R };
+    const obs = textRects(area);
+    for (const o of stickers) if (o !== s && o.dataset.placed && o.style.visibility !== 'hidden') { const b = o.getBoundingClientRect(), h = lag(o); if (b.width) obs.push({ left: b.left, right: b.right, top: b.top - h, bottom: b.bottom - h }); }
+    const free = (dx, dy) => {
+      const c = { left: r.left + dx, right: r.right + dx, top: r.top + dy, bottom: r.bottom + dy };
+      if (c.left < 4 || c.right > vw - 4) return false;
+      return !obs.some(o => hit(c, o));
+    };
+    let best = null;
+    if (!free(0, 0)) {
+      for (let d = 12; d <= R && !best; d += 12)
+        for (let i = -d; i <= d && !best; i += 12)
+          for (const [dx, dy] of [[i, -d], [i, d], [-d, i], [d, i]]) if (free(dx, dy)) { best = [dx, dy]; break; }
+      if (best) { s.dataset.ox = best[0]; s.dataset.oy = best[1]; s.style.translate = `${best[0]}px ${best[1]}px`; }
+      else s.style.visibility = 'hidden';
+    }
+    s.dataset.placed = 1;
+  };
+  const run = () => { stickers.forEach(s => delete s.dataset.placed); stickers.forEach(place); };
+  let t;
+  const later = () => { clearTimeout(t); t = setTimeout(run, 150); };
+  addEventListener('resize', later);
+  addEventListener('load', later);
+  (document.fonts?.ready || Promise.resolve()).then(later);
+  setTimeout(run, 1200);
 }

@@ -54,7 +54,7 @@ p{margin:0 0 14px}a{color:inherit}img{max-width:100%;height:auto;display:block}
 .st{position:absolute;z-index:3;user-select:none;-webkit-user-drag:none;filter:drop-shadow(0 8px 10px rgb(32 23 23/.18));transition:transform .25s}
 .st:hover{transform:rotate(var(--r2,6deg)) scale(1.08)}
 .drag{cursor:grab;touch-action:none}.drag.grabbing{cursor:grabbing;transition:none;transform:scale(1.12) rotate(-4deg);z-index:9}
-@keyframes bob{50%{translate:0 -10px}}.bob{animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{margin-top:-10px}}.bob{animation:bob 4s ease-in-out infinite}
 @media(max-width:700px){.hide-sm{display:none}}
 
 /* glow */
