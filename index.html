@@ -159,20 +159,21 @@
 
 <!-- CURRÍCULO -->
 <style>
-.cv .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(16px,2vw,24px)}
-.cv .photo img{border-radius:140px 140px 40px 40px;height:100%;object-fit:cover;object-position:50% 22%;box-shadow:var(--shadow)}
+.cv .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(16px,2vw,24px)}
+.cv .photo img{border-radius:40px;width:100%;aspect-ratio:21/8;object-fit:cover;box-shadow:var(--shadow)}
 .cv .items{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(14px,2vw,24px)}
 .cv dl{margin:0}.cv dt{font-weight:600;line-height:1.35}.cv dd{margin:2px 0 14px;font-size:14px}
 .cv .full{grid-column:1/-1}
 .cv .items{align-content:start}
 .cv .contato-cv dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:4px 24px}.cv .contato-cv dd{margin-bottom:8px}
 .cv .b-wine .chips{margin-bottom:16px}.cv .b-wine h4{margin:0 0 8px;font-size:16px}
-@media(max-width:860px){.cv .wrap{grid-template-columns:1fr}.cv .photo img{max-height:440px;width:100%}}
+.cv .items{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:860px){.cv .photo img{aspect-ratio:4/3}.cv .items{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band cv" id="curriculo" aria-labelledby="cv-t">
   <h2 id="cv-t" class="wrap" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Currículo</h2>
   <div class="wrap">
-    <div class="photo reveal"><img src="foto-3.webp" alt="Analu sorrindo, de óculos e jaqueta marrom" width="800" height="1979" loading="lazy"></div>
+    <div class="photo reveal"><img src="foto-4.webp" alt="Analu de óculos e blusa azul-marinho, olhando para baixo e sorrindo, com a água ao fundo" width="1600" height="1070" loading="lazy" style="object-position:50% 38%"></div>
     <div class="items">
       <article class="bento b-orange reveal"><h3>Educação</h3><dl>
         <dt>Administração · Universidade Cruzeiro do Sul</dt><dd>Bacharelado, 6º semestre · desde 2024</dd>
