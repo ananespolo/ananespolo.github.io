@@ -1,240 +1,435 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Analu Nespolo · Brand & UX/UI Designer</title>
-<meta name="claude:search" content="Portfólio de uma designer de marca e de interfaces, com dois estudos de caso de pequenos negócios de alimentação: uma cafeteria e uma marmitaria. Visual de papel amassado com laranja, rosa e vinho, títulos condensados e stickers ilustrados que dá para arrastar. Tem sobre mim, currículo, projetos, depoimento e contato.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link crossorigin="anonymous" referrerpolicy="no-referrer" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Poppins:wght@400;500;600&family=Raleway:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css">
-<script>try{const t=localStorage.getItem("tema");if(t==="light"||t==="dark")document.documentElement.dataset.tema=t}catch(e){}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Segurança: só rodam scripts do próprio site (o script da classe "js", mais abaixo, entra pelo hash)
+       e o único conteúdo de fora é o quadro do mural, do Padlet. Para incluir algo externo, veja "Segurança" no README. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; frame-src https://padlet.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <title>Cafeteria O Farol · Café e confeitaria em Guaratuba, PR</title>
+  <meta name="description" content="Cafeteria O Farol, no centro de Guaratuba (PR): cafés especiais, doces artesanais, brunch e opções veganas. Ter. a dom., 13h30 às 20h30. Pedidos pelo WhatsApp.">
+  <!-- Confirma no Google Search Console (conta Google da cafeteria) que o site é da cafeteria. Não remova. -->
+  <meta name="google-site-verification" content="EqWvrdV_qHsFXTIqwcjDQRMBNiW_1FZI0SmngIevufM">
+  <meta name="theme-color" content="#F5EEE2">
+  <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Cafeteria O Farol">
+  <meta property="og:title" content="Cafeteria O Farol · Guaratuba, PR">
+  <meta property="og:description" content="Sempre uma luz acesa. Cafés especiais, confeitaria artesanal e brunch no centro de Guaratuba. Ter. a dom., 13h30 às 20h30. Pedidos pelo WhatsApp.">
+  <link rel="canonical" href="https://cafeteria-o-farol.github.io/">
+  <meta property="og:url" content="https://cafeteria-o-farol.github.io/">
+  <meta property="og:image" content="https://cafeteria-o-farol.github.io/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo da Cafeteria O Farol: um farol diante do sol, sobre o mar de ondinhas">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css?v=11">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/js/config.js?v=3"></script>
+  <script src="assets/js/main.js?v=12" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "@id": "https://cafeteria-o-farol.github.io/#cafeteria",
+    "name": "Cafeteria O Farol",
+    "alternateName": ["O Farol · Cafeteria & Confeitaria", "O Farol"],
+    "slogan": "Sempre uma luz acesa.",
+    "description": "Cafeteria e confeitaria no centro de Guaratuba (PR): cafés especiais, doces artesanais, brunch e opções veganas. Metade do cardápio é vegana.",
+    "url": "https://cafeteria-o-farol.github.io/",
+    "telephone": "+55 41 98798-3084",
+    "image": "https://cafeteria-o-farol.github.io/assets/img/og-image.png",
+    "logo": "https://cafeteria-o-farol.github.io/favicon-192.png",
+    "servesCuisine": ["Café", "Cafés especiais", "Confeitaria", "Brunch", "Opções veganas"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "R. Cap. João Pedro, 158",
+      "addressLocality": "Guaratuba",
+      "addressRegion": "PR",
+      "addressCountry": "BR"
+    },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=R.%20Cap.%20Jo%C3%A3o%20Pedro%2C%20158%20-%20Centro%2C%20Guaratuba%20-%20PR",
+    "areaServed": { "@type": "City", "name": "Guaratuba" },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "13:30",
+      "closes": "20:30"
+    }],
+    "potentialAction": {
+      "@type": "OrderAction",
+      "target": "https://wa.me/message/LRYPQLJEQ4PVL1"
+    },
+    "parentOrganization": { "@type": "Organization", "name": "Amplaeduca" }
+  }
+  </script>
 </head>
 <body>
-<a class="skip" href="#conteudo">Pular para o conteúdo</a>
-<div class="progress" aria-hidden="true"></div>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="index.html">Analu Nespolo</a>
-    <button class="theme" type="button" aria-label="Trocar entre tema claro e escuro"><svg class="moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="currentColor"/></svg><svg class="sun" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
-    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
-    <nav class="nav" id="menu" aria-label="Principal">
-      <a href="#projetos">Projetos</a><a href="#sobre">Sobre mim</a><a href="sobre.html">Minha história</a><a href="#curriculo">Currículo</a><a class="btn" href="#contato">Fale comigo</a>
-    </nav>
-  </div>
-</header>
-
-<main id="conteudo">
-<!-- CAPA -->
-<style>
-.hero{margin-top:-72px;padding-top:72px;min-height:min(100svh,920px);display:grid;place-items:center;overflow:hidden}
-.hero .wrap{text-align:center;position:relative;z-index:2;padding-block:80px 120px}
-.hero h1{font-size:clamp(60px,17vw,240px);line-height:.85}
-@media(max-width:700px){.hero .wrap{padding-bottom:230px}.hero .st{width:var(--sm)!important;left:var(--l,auto)!important;right:var(--rr,auto)!important;top:var(--t,auto)!important;bottom:var(--b,auto)!important}.about .tags{height:auto;display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.about .tags .tag{position:static!important}}
-.hero .sub{font:400 clamp(16px,2vw,22px) Poppins,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);margin:10px 0 26px}
-.hero .lede{margin:0 auto 30px}
-.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-.hint{display:inline-flex;gap:10px;align-items:center;margin-top:34px;font-size:14px;color:var(--mute)}
-.hint button{background:none;border:0;color:var(--acc);font:600 14px Poppins,sans-serif;text-decoration:underline;cursor:pointer;min-height:44px}
-</style>
-<section class="hero" data-play aria-label="Apresentação">
-  <img class="st drag" src="s-pincel.webp" alt="Sticker de pincel" style="--sm:58px;--l:3%;--t:84px;width:clamp(80px,10vw,150px);left:6%;top:16%;--r2:-10deg">
-  <img class="st drag" src="s-ana-oval.webp" alt="Sticker da Analu sorrindo" style="--sm:110px;--l:6%;--b:28px;width:clamp(110px,13vw,200px);left:3%;top:44%">
-  <img class="st drag hide-sm" src="s-estrela.webp" alt="Sticker de estrela" style="width:clamp(70px,7vw,110px);left:22%;bottom:10%">
-  <img class="st drag" src="s-cafe.webp" alt="Sticker de xícara de café" style="--sm:70px;--l:40%;--b:40px;width:clamp(70px,7vw,110px);left:8%;bottom:6%">
-  <img class="st drag" src="s-ana-arco.webp" alt="Sticker da Analu num arco lilás" style="--sm:104px;--rr:6%;--b:20px;width:clamp(100px,11vw,165px);right:1.5%;top:30%">
-  <img class="st drag bob" src="s-brilho-lilas-1.webp" alt="Sticker de brilho" style="--sm:44px;--rr:5%;--t:90px;width:clamp(44px,4.5vw,70px);right:20%;top:12%">
-  <img class="st drag hide-sm" src="s-lampada.webp" alt="Sticker de lâmpada" style="width:clamp(80px,8vw,120px);right:14%;bottom:12%">
-  <img class="st drag hide-sm" src="s-asterisco-lilas.webp" alt="Sticker de asterisco" style="width:clamp(50px,5vw,80px);right:4%;bottom:26%">
-  <img class="st drag hide-sm" src="s-flor-laranja.webp" alt="Sticker de flor" style="width:clamp(50px,5vw,80px);left:58%;bottom:7%">
-  <div class="wrap">
-    <h1>Portfólio</h1>
-    <p class="sub">Brand &amp; UI/UX Design</p>
-    <p class="lede">Sou a Analu Nespolo. Crio marcas e experiências digitais para pequenos negócios, unindo design e estratégia de negócio.</p>
-    <div class="ctas"><a class="btn" href="#projetos">Ver projetos</a><a class="btn alt" href="#contato">Fale comigo</a></div>
-    <p class="hint">Psiu: os stickers se mexem. Arraste e bagunce à vontade. <button type="button" data-tidy>Arrumar</button></p>
-  </div>
-</section>
-
-<!-- SOBRE MIM -->
-<style>
-.about{--gx:22%;--gy:22%}
-.about .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:end}
-.about h2{color:#fff;position:relative}
-.about .tags{position:relative;height:0}
-.about .tags .tag{position:absolute}
-.about .card{margin-top:30px}
-.about .name{font:600 clamp(22px,2.4vw,28px) Poppins,sans-serif;color:var(--acc);margin-bottom:14px}
-.about .pic{position:relative}.about .pic img.ph{border-radius:48px;box-shadow:var(--shadow);aspect-ratio:5/6;object-fit:cover;width:100%}
-@media(max-width:860px){.about .wrap{grid-template-columns:1fr}}
-</style>
-<section class="band glow about" id="sobre">
-  <div class="wrap">
-    <div class="reveal">
-      <h2>Sobre mim</h2>
-      <div class="tags" aria-hidden="true">
-        <span class="tag t-pinkl" style="left:min(50%,420px);top:-178px;rotate:-5deg">UI/UX</span>
-        <span class="tag t-pink" style="left:2%;top:-14px;rotate:4deg">Design</span>
-        <span class="tag t-wine" style="right:4%;top:4px;rotate:-4deg">Criatividade</span>
-      </div>
-      <div class="card">
-        <p class="name">Analu Nespolo, 21 anos</p>
-        <p>Sou designer de marca e de interfaces e ajudo pequenos negócios a terem marcas e experiências digitais que fazem sentido e geram resultado.</p>
-        <p>Estou no 6º semestre de Administração, então olho cada projeto além da estética: o que a marca precisa comunicar, com quem fala e como o design facilita a venda.</p>
-        <p>Comecei com identidades, rótulos e embalagens para negócios de alimentação. Venho das artes e da pintura em tela, e hoje me aprofundo em UX/UI pela formação Google UX Design.</p>
-        <p class="small" style="color:var(--acc);margin:18px 0 10px">O que eu faço</p>
-        <ul class="chips"><li>Identidade visual e branding</li><li>Embalagens e rótulos</li><li>Peças para redes sociais</li><li>UX/UI para sites e apps</li></ul>
-        <a class="btn" href="sobre.html" style="margin-top:22px">Conhecer minha história</a>
+  <!-- Topo -->
+  <header class="topo" data-topo>
+    <div class="topo__inner container">
+      <a class="topo__logo" href="#inicio" aria-label="Cafeteria O Farol · voltar ao início">
+        <img src="assets/img/logo/logo-horizontal-positivo.svg" alt="Cafeteria O Farol" width="324" height="80">
+      </a>
+      <nav class="topo__nav" id="menu" aria-label="Principal">
+        <a href="#visite">Horário e local</a>
+        <a href="#pedidos">Pedidos</a>
+        <a href="#a-casa">A casa</a>
+        <a href="#vitrine">Vitrine</a>
+        <a href="#mural">Mural</a>
+        <a href="#hora-do-farol">Hora do Farol</a>
+        <a class="btn topo__nav-cardapio" href="cardapio/" data-cardapio>Ver cardápio</a>
+      </nav>
+      <div class="topo__acoes">
+        <p class="status status--mini topo__status" data-status data-status-curto>
+          <span class="status__luz" aria-hidden="true"></span><span data-status-texto>Horário</span>
+        </p>
+        <a class="btn btn--pequeno topo__pedido" href="https://wa.me/message/LRYPQLJEQ4PVL1" target="_blank" rel="noopener">Fazer pedido</a>
+        <button class="topo__menu" type="button" aria-expanded="false" aria-controls="menu" data-menu-botao>
+          <span class="topo__menu-icone" aria-hidden="true"><span></span><span></span></span>
+          <span class="topo__menu-texto">Menu</span>
+        </button>
       </div>
     </div>
-    <div class="pic reveal">
-      <img class="ph" src="foto-1.webp" alt="Analu sorrindo ao ar livre, com o mar e as montanhas ao fundo" width="1000" height="1000" loading="lazy">
-      <img class="st drag" src="s-brilho-laranja.webp" alt="Sticker de brilho laranja" style="width:70px;right:-14px;top:-24px">
-    </div>
-  </div>
-</section>
+  </header>
 
-<!-- CURRÍCULO -->
-<style>
-.cv .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(16px,2vw,24px)}
-.cv .photo img{border-radius:140px 140px 40px 40px;height:100%;object-fit:cover;object-position:50% 22%;box-shadow:var(--shadow)}
-.cv .items{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(14px,2vw,24px)}
-.cv dl{margin:0}.cv dt{font-weight:600;line-height:1.35}.cv dd{margin:2px 0 14px;font-size:14px}
-.cv .full{grid-column:1/-1}
-.cv .b-wine .chips{margin-bottom:16px}.cv .b-wine h4{margin:0 0 8px;font-size:16px}
-@media(max-width:860px){.cv .wrap{grid-template-columns:1fr}.cv .photo img{max-height:440px;width:100%}}
-</style>
-<section class="band cv" id="curriculo" aria-labelledby="cv-t">
-  <h2 id="cv-t" class="wrap" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Currículo</h2>
-  <div class="wrap">
-    <div class="photo reveal"><img src="foto-3.webp" alt="Analu sorrindo, de óculos e jaqueta marrom" width="800" height="1979" loading="lazy"></div>
-    <div class="items">
-      <article class="bento b-orange reveal"><h3>Educação</h3><dl>
-        <dt>Administração · Universidade Cruzeiro do Sul</dt><dd>Bacharelado, 6º semestre · desde 2024</dd>
-        <dt>Formação Google UX Design</dt><dd>Em andamento · Foundations of UX Design e Start the UX Design Process concluídos</dd>
-        <dt>Hand Paint · Escola Casa, Escola de Arte e Design</dt><dd>Junho a outubro de 2026</dd>
-        <dt>Inglês · Rockfeller Language Center</dt><dd>2026</dd></dl></article>
-      <article class="bento b-pink reveal"><h3>Experiência</h3><dl>
-        <dt>Ananesp · Brand &amp; UX/UI Design</dt><dd>Dezembro de 2026 até hoje</dd>
-        <dt>O Farol e Luciana · Comida de mãe</dt><dd>Identidade visual, manual da marca e sites · 2026</dd>
-        <dt>Atendimento e gestão documental</dt><dd>Registro de Imóveis de Guaratuba e de Matinhos · 2024 a 2025. Jornada do cliente, fluxos e linguagem simples</dd></dl></article>
-      <article class="bento b-pinkl reveal"><h3>Contato</h3><dl>
-        <dt>analuizanespolo@gmail.com</dt><dd>E-mail</dd>
-        <dt><a href="https://www.linkedin.com/in/ananespolo-ux/" rel="noopener noreferrer">linkedin.com/in/ananespolo-ux</a></dt><dd>LinkedIn</dd>
-        <dt>Aberta a freelas</dt><dd>e a oportunidades em UX/UI e design de marca</dd></dl></article>
-      <article class="bento b-wine reveal"><h3>Skills, apps e idiomas</h3>
-        <h4>Skills</h4><ul class="chips"><li>Identidade visual e branding</li><li>Embalagens e rótulos</li><li>Redes sociais</li><li>UX/UI</li><li>Pesquisa com usuários</li><li>Arquitetura da informação</li><li>Prototipagem</li><li>Estratégia de negócio</li><li>Marketing</li></ul>
-        <h4>Apps</h4><ul class="chips"><li>Figma</li><li>Canva</li><li>Adobe Express</li><li>Claude</li><li>Nano Banana</li></ul>
-        <h4>Idiomas</h4><ul class="chips"><li>Português nativo</li><li>Inglês intermediário</li><li>Espanhol básico</li></ul>
-      </article>
-    </div>
-  </div>
-</section>
+  <main id="conteudo">
 
-<!-- PROJETOS -->
-<style>
-.projects .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:40px}
-.proj{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center;text-decoration:none;color:inherit;position:relative;margin-bottom:32px;transition:transform .3s}
-.proj:hover{transform:translateY(-4px) rotate(-.4deg)}
-.proj .pv{border-radius:24px;overflow:hidden}.proj .pv img{transition:transform .6s;width:100%}
-.proj:hover .pv img{transform:scale(1.05)}
-.proj .meta{font-size:14px;color:var(--mute);margin:14px 0 6px}
-.proj h3{font-size:clamp(40px,5vw,64px);color:var(--title)}
-.proj .tags{display:flex;flex-wrap:wrap;gap:8px}.proj .tags .tag{font-size:15px;padding:8px 16px}
-.proj .go{margin-top:20px}
-.proj.flip .pv{order:2}
-@media(max-width:860px){.proj{grid-template-columns:1fr}.proj.flip .pv{order:0}}
-</style>
-<section class="band projects" id="projetos">
-  <div class="wrap">
-    <div class="head"><h2 class="reveal">Projetos</h2><p class="lede mute reveal" style="margin:0;max-width:24em">Dois casos reais de negócios de alimentação, do conceito ao site no ar.</p></div>
-    <a class="proj card reveal" href="farol.html">
-      <div class="pv"><img src="f-flatlay.webp" alt="Papelaria e embalagens azul-marinho da cafeteria O Farol: copo, cartões, selos e caixa" width="998" height="543" loading="lazy"></div>
-      <div><div class="tags"><span class="tag t-orange">Identidade visual</span><span class="tag t-pink">Manual da marca</span><span class="tag t-wine">Site</span><span class="tag t-pinkl">Marketing</span></div>
-        <p class="meta">Cafeteria &amp; confeitaria · Guaratuba, PR · 2026</p><h3>O Farol</h3>
-        <p>Identidade visual completa, manual da marca de 19 páginas, site no ar e uma ação de marketing com fotos dos clientes.</p>
-        <span class="btn go">Ver estudo de caso</span></div>
-      <img class="st" src="s-cafe.webp" alt="" style="width:96px;right:-14px;top:-40px;rotate:8deg">
-    </a>
-    <a class="proj card flip reveal" href="luciana.html">
-      <div class="pv browser"><div class="bar"><i></i><i></i><i></i><span>luciana · comida de mãe</span></div><img src="luc-d-inicio.webp" alt="Página inicial do site da marmitaria Luciana com o retrato ilustrado dela" width="1440" height="900" loading="lazy"></div>
-      <div><div class="tags"><span class="tag t-orange">Identidade visual</span><span class="tag t-pink">Site de pedidos</span></div>
-        <p class="meta">Marmitaria · Matinhos, PR · 2026</p><h3>Luciana · Comida de mãe</h3>
-        <p>Uma marca que coloca o rosto de quem cozinha no centro, e um site em que o pedido vira um bilhete pronto para o WhatsApp.</p>
-        <span class="btn go">Ver estudo de caso</span></div>
-      <img class="st" src="s-flor-laranja.webp" alt="" style="width:80px;left:-20px;top:-30px">
-    </a>
-  </div>
-</section>
-
-<!-- IA -->
-<style>
-.ai .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:36px}
-.ai .tool{transition:transform .25s;cursor:default}.ai .tool:hover{transform:translateY(-6px) rotate(-1.5deg)}
-.ai .tool:nth-child(even):hover{transform:translateY(-6px) rotate(1.5deg)}
-@media(max-width:860px){.ai .head{grid-template-columns:1fr}}
-</style>
-<section class="band ai" aria-labelledby="ia-t">
-  <div class="wrap">
-    <div class="head"><h2 id="ia-t" class="reveal">Como eu trabalho com IA</h2><p class="lede reveal" style="margin:0">Uso IA abertamente, como parte do processo. Ela acelera a produção e me deixa testar mais caminhos. O olhar de design e as decisões continuam sendo meus.</p></div>
-    <div class="grid g4">
-      <article class="bento b-orange tool reveal"><h3>Figma</h3><p>Onde o sistema nasce e mora: logo, componentes, selos e as folhas de exportação.</p></article>
-      <article class="bento b-pink tool reveal"><h3>Claude</h3><p>Parceiro de pesquisa, texto, revisão do manual e código dos sites. Conectado ao Figma.</p></article>
-      <article class="bento b-pinkl tool reveal"><h3>Nano Banana</h3><p>Ilustrações, stickers e mockups de apresentação gerados a partir dos arquivos da marca.</p></article>
-      <article class="bento b-wine tool reveal"><h3>Eu</h3><p>O conceito, as regras, cada escolha de cor e de texto, e a decisão do que fica e do que sai.</p></article>
-    </div>
-    <img class="st drag hide-sm" src="s-lampada.webp" alt="Sticker de lâmpada" style="width:clamp(70px,8vw,110px);right:6%;top:60px">
-  </div>
-</section>
-
-<!-- DEPOIMENTO -->
-<style>
-.quote .card{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,56px)}
-.quote .q{font:700 120px/0.6 Oswald,sans-serif;color:var(--acc);height:56px;display:block}
-.quote .main{font:600 clamp(20px,2.3vw,28px)/1.35 Poppins,sans-serif}
-.quote .who{display:flex;align-items:center;gap:12px;margin-top:22px}
-.quote .who b{display:grid;place-items:center;flex:none;width:48px;height:48px;aspect-ratio:1;line-height:1;border-radius:50%;background:var(--wine);color:#fff;font:700 22px Oswald,sans-serif}
-@media(max-width:860px){.quote .card{grid-template-columns:1fr}}
-</style>
-<section class="band glow-pink quote" aria-labelledby="dep-t">
-  <div class="wrap">
-    <figure class="card reveal">
-      <span class="tag t-wine" style="position:absolute;top:-20px;left:32px;rotate:-4deg" id="dep-t">Depoimento</span>
-      <div><span class="q" aria-hidden="true">“</span><blockquote class="main" style="margin:0">Acompanhei de pertinho a construção dessa marca e a capacidade da Ana em se adaptar, se reinventar e manter a criatividade viva no meio disso tudo.</blockquote>
-        <figcaption class="who"><b aria-hidden="true">M</b><span><strong style="color:var(--ink)">Marcos</strong><br>Acompanhou de perto a construção da marca O Farol</span></figcaption></div>
-      <div class="mute"><p>Em poucos dias a Ana descobriu que o Claude pode ser um parceiro promissor, que ao conectar ele ao Figma e ao Nano Banana, sua capacidade é multiplicada e que todas essas ferramentas juntas, na mão certa, podem gerar resultados incríveis.</p>
-        <p>Com a identidade visual em mãos, ela rapidamente criou um site para o café, mesmo sem nunca ter programado na vida.</p>
-        <p>Entendendo sobre UX e pensando no que o usuário sente ao acessar o site, que informações ele busca, quais as dores e desejos, ela construiu algo realmente útil, não apenas uma homepage bonita.</p></div>
-      <img class="st drag" src="s-ana-oval.webp" alt="Sticker da Analu" style="width:clamp(80px,8vw,110px);right:-24px;top:-96px">
-    </figure>
-  </div>
-</section>
-
-<!-- CONTATO -->
-<section class="band glow contact" id="contato" style="--gx:28%;--gy:30%">
-  <div class="wrap">
-    <div>
-      <h2 class="reveal">Vamos conversar?</h2>
-      <div class="card reveal" style="margin-top:28px">
-        <p>Estou aberta a projetos como freelancer e a oportunidades em UX/UI e design de marca. Tem um negócio que precisa de uma marca com propósito? Me manda uma mensagem!</p>
-        <div class="mail-row"><span class="mail">analuizanespolo@gmail.com</span><button class="btn" type="button" data-copy="analuizanespolo@gmail.com">Copiar e-mail</button></div>
-        <div class="mail-row"><a class="btn li" href="https://www.linkedin.com/in/ananespolo-ux/" rel="noopener noreferrer">Mandar mensagem no LinkedIn</a></div>
-        <div class="mail-row"><a class="btn alt" href="mailto:analuizanespolo@gmail.com">Abrir no app de e-mail</a><a class="btn alt" href="https://www.linkedin.com/in/ananespolo-ux/" rel="noopener noreferrer">Ver meu perfil</a></div>
+    <!-- Início -->
+    <section class="hero" id="inicio" aria-label="Início">
+      <div class="mar" aria-hidden="true">
+        <span class="mar__ondas"></span>
+        <span class="mar__ondas mar__ondas--2"></span>
       </div>
-    </div>
-    <div style="position:relative;min-height:340px" class="reveal">
-      <img class="st drag" src="s-ana-coracao.webp" alt="Sticker da Analu dentro de um coração" style="width:min(100%,380px);left:50%;top:50%;margin:-170px 0 0 -190px">
-      <img class="st drag bob" src="s-estrela.webp" alt="Sticker de estrela" style="width:84px;right:6%;bottom:0">
-      <img class="st drag" src="s-brilho-lilas-1.webp" alt="Sticker de brilho" style="width:60px;left:4%;top:4%">
-    </div>
-  </div>
-</section>
-</main>
+      <div class="hero__inner container">
+        <h1 class="hero__logo" data-hero-logo>
+          <img src="assets/img/logo/logo-vertical-positivo.svg" alt="Cafeteria O Farol" width="265" height="227">
+        </h1>
+        <p class="hero__assinatura">Sempre uma luz acesa.</p>
+        <div class="hero__acoes">
+          <a class="btn" href="https://wa.me/message/LRYPQLJEQ4PVL1" target="_blank" rel="noopener">Pedir pelo WhatsApp <span class="seta" aria-hidden="true">↗</span></a>
+          <a class="hero__link" href="cardapio/" data-cardapio>Ver cardápio</a>
+        </div>
+        <!-- O essencial numa linha só: se está aberto agora com o horário, e o endereço.
+             "Aberto agora" / "Fechado agora" vem do main.js; sem JavaScript, aparece só o horário. -->
+        <p class="hero__info">
+          <a class="hero__item" href="#visite" data-status data-status-curto><span class="status__luz" aria-hidden="true"></span><span><span class="hero__agora" data-status-texto></span>Ter. a dom., 13h30 às 20h30</span></a>
+          <a class="hero__item" href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Cap.%20Jo%C3%A3o%20Pedro%2C%20158%20-%20Centro%2C%20Guaratuba%20-%20PR" target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 14.5s4.8-4.2 4.8-8A4.8 4.8 0 0 0 3.2 6.5c0 3.8 4.8 8 4.8 8Z"/><circle cx="8" cy="6.5" r="1.7"/></svg>R. Cap. João Pedro, 158 · Centro</a>
+        </p>
+      </div>
+    </section>
 
-<footer class="foot"><div class="wrap"><span>© 2026 Analu Nespolo</span><span>Brand &amp; UX/UI Designer · Design com estratégia de negócio</span></div></footer>
-<div class="toast" role="status" aria-live="polite"></div>
-<script src="site.js"></script>
+    <!-- Visite -->
+    <section class="secao visite" id="visite" aria-labelledby="titulo-visite">
+      <div class="container visite__grade">
+        <div class="visite__texto">
+          <p class="sobrelinha revelar">Horário e endereço</p>
+          <!-- O mais importante em maior: o endereço é o título, o horário vem logo abaixo -->
+          <h2 class="titulo-1 revelar" id="titulo-visite">R. Cap. João Pedro, 158</h2>
+          <p class="visite__bairro revelar" style="--atraso:.04s">Centro · Guaratuba, PR</p>
+          <p class="lead revelar" style="--atraso:.08s">A luz fica acesa na porta: a luminária âmbar acende enquanto o café está aberto. É só procurar a placa azul, entre a janela de atendimento e a porta.</p>
+          <div class="visite__acoes revelar" style="--atraso:.12s">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Cap.%20Jo%C3%A3o%20Pedro%2C%20158%20-%20Centro%2C%20Guaratuba%20-%20PR" target="_blank" rel="noopener" data-mapa>Abrir no mapa <span class="seta" aria-hidden="true">↗</span></a>
+            <button class="btn btn--contorno" type="button" data-copiar="R. Cap. João Pedro, 158 - Centro, Guaratuba - PR">Copiar endereço</button>
+          </div>
+          <div class="horarios revelar" style="--atraso:.16s">
+            <h3 class="horarios__titulo">Terça a domingo, das 13h30 às 20h30</h3>
+            <ul class="horarios__lista">
+              <li data-dia="2"><span>Terça</span><span>13h30 às 20h30</span></li>
+              <li data-dia="3"><span>Quarta</span><span>13h30 às 20h30</span></li>
+              <li data-dia="4"><span>Quinta</span><span>13h30 às 20h30</span></li>
+              <li data-dia="5"><span>Sexta</span><span>13h30 às 20h30</span></li>
+              <li data-dia="6"><span>Sábado</span><span>13h30 às 20h30</span></li>
+              <li data-dia="0"><span>Domingo</span><span>13h30 às 20h30</span></li>
+              <li data-dia="1"><span>Segunda</span><span>Fechado</span></li>
+            </ul>
+            <p class="horarios__farol"><img src="assets/img/icones/fim-de-tarde.svg" alt="" width="25" height="16">Hora do Farol, de terça a domingo, das 17h às 19h</p>
+          </div>
+        </div>
+
+        <div class="fachada revelar" style="--atraso:.1s">
+          <button class="lanterna" type="button" data-lanterna aria-label="Luminária da porta">
+            <svg viewBox="0 0 120 150" aria-hidden="true" focusable="false">
+              <defs>
+                <radialGradient id="halo-lanterna">
+                  <stop offset="0" stop-color="#F2B440" stop-opacity=".8"/>
+                  <stop offset=".42" stop-color="#F2B440" stop-opacity=".3"/>
+                  <stop offset="1" stop-color="#F2B440" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <circle class="lanterna__halo" cx="60" cy="84" r="60" fill="url(#halo-lanterna)"/>
+              <path d="M40 8h40M60 8v20" fill="none" stroke="#0E2238" stroke-width="4" stroke-linecap="round"/>
+              <path d="M38 46 60 28l22 18z" fill="#0E2238" stroke="#0E2238" stroke-width="4" stroke-linejoin="round"/>
+              <rect x="34" y="46" width="52" height="8" rx="3" fill="#0E2238"/>
+              <rect class="lanterna__vidro" x="41" y="54" width="38" height="52" rx="5" stroke="#0E2238" stroke-width="4"/>
+              <path d="M60 56v48" stroke="#0E2238" stroke-width="2.5"/>
+              <rect x="34" y="104" width="52" height="8" rx="3" fill="#0E2238"/>
+              <path d="M49 112h22l-4 8H53z" fill="#0E2238"/>
+            </svg>
+          </button>
+          <div class="placa">
+            <img src="assets/img/logo/logo-vertical-negativo.svg" alt="Placa d’O Farol na fachada" width="265" height="227">
+          </div>
+          <p class="status status--placa fachada__status" data-status>
+            <span class="status__luz" aria-hidden="true"></span><span data-status-texto>Terça a domingo, das 13h30 às 20h30</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pedidos -->
+    <section class="secao secao--farol pedidos" id="pedidos" aria-labelledby="titulo-pedidos">
+      <div class="container pedidos__grade">
+        <div class="pedidos__texto">
+          <p class="sobrelinha revelar">Pedidos e contato</p>
+          <h2 class="titulo-1 revelar" id="titulo-pedidos">Manda um sinal pelo WhatsApp.</h2>
+          <p class="lead revelar" style="--atraso:.06s">Pedido para viagem, encomenda ou aquela dúvida sobre o cardápio: é só chamar. A conversa abre direto com O Farol.</p>
+          <div class="pedidos__acoes revelar" style="--atraso:.12s">
+            <a class="btn btn--luz" href="https://wa.me/message/LRYPQLJEQ4PVL1" target="_blank" rel="noopener">Chamar no WhatsApp <span class="seta" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <figure class="conversa revelar" style="--atraso:.1s">
+          <div class="conversa__tela">
+            <div class="conversa__topo" aria-hidden="true">
+              <span class="conversa__avatar"><img src="assets/img/logo/simbolo-positivo.svg" alt="" width="28" height="32" loading="lazy"></span>
+              <span class="conversa__nome">O Farol<small>Cafeteria &amp; Confeitaria</small></span>
+            </div>
+            <ul class="conversa__mensagens">
+              <li class="balao revelar" style="--atraso:.3s">Oi! Qual é o bolo do dia?</li>
+              <li class="balao revelar" style="--atraso:.55s">Separa dois coados para viagem? Passo às 17h.</li>
+              <li class="balao revelar" style="--atraso:.8s">Tem opção vegana hoje?</li>
+              <li class="balao balao--farol revelar" style="--atraso:1.15s"><span class="digitando" aria-hidden="true"><span></span><span></span><span></span></span><span class="sr-only">O Farol está digitando</span></li>
+            </ul>
+          </div>
+          <figcaption class="conversa__legenda">Exemplos do que dá para perguntar.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- A casa -->
+    <section class="secao casa" id="a-casa">
+      <div class="container">
+        <div class="casa__intro">
+          <div class="revelar">
+            <p class="sobrelinha">A casa</p>
+            <h2 class="titulo-1">Um lugar para chegar, desacelerar e se sentir em casa.</h2>
+          </div>
+          <p class="lead revelar" style="--atraso:.1s">O Farol é a cafeteria e confeitaria da Amplaeduca, escola de cursos profissionalizantes com foco náutico no centro de Guaratuba. O nome vem da escola: o farol é a luz que guia quem está chegando.</p>
+        </div>
+
+        <div class="conceito">
+          <div class="revelar">
+            <p class="sobrelinha sobrelinha--luz">O conceito</p>
+            <p class="conceito__titulo">Uma luz acesa para você chegar.</p>
+            <div class="conceito__texto">
+              <p>O farol existe para quem está chegando. O Farol também: para quem sai da loja no fim do expediente, para quem vem do treino, para quem passeia pelo centro depois da praia.</p>
+              <p>E a luz acende para todo mundo: metade do cardápio é vegana, então ninguém da mesa fica de fora.</p>
+            </div>
+            <div class="cortes cortes--esquerda conceito__cortes" aria-hidden="true"><span></span><span></span><span></span></div>
+          </div>
+          <figure class="polaroide revelar" style="--atraso:.12s">
+            <img class="polaroide__foto" src="assets/img/fotos/janela.jpg" alt="A janela de atendimento da Cafeteria O Farol, no centro de Guaratuba: toldo azul, balcão de madeira e as luminárias acesas lá dentro" width="428" height="460" loading="lazy">
+            <figcaption>A janela de atendimento, na R. Cap. João Pedro.</figcaption>
+            <img class="polaroide__selo" src="assets/img/grafismos/selo.svg" alt="" width="720" height="720" loading="lazy">
+          </figure>
+        </div>
+
+        <ul class="valores" aria-label="Nossos valores">
+          <li class="valor revelar"><h3>Acolhimento</h3><p>Receber todo mundo como em casa.</p></li>
+          <li class="valor revelar" style="--atraso:.08s"><h3>Cuidado artesanal</h3><p>Feito à mão, com ingredientes selecionados.</p></li>
+          <li class="valor revelar" style="--atraso:.16s"><h3>Constância</h3><p>Como o farol que não apaga: a mesma qualidade todo dia.</p></li>
+          <li class="valor revelar" style="--atraso:.24s"><h3>Encontro</h3><p>Espaço para conversas, pausas e boas ideias.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- O que tem aqui -->
+    <section class="secao secao--mar servicos" id="o-que-tem" aria-labelledby="titulo-servicos">
+      <div class="container">
+        <div class="quadro">
+        <div class="secao__topo revelar">
+          <div>
+            <p class="sobrelinha">O que tem aqui</p>
+            <h2 class="titulo-1" id="titulo-servicos">Café passado na hora e doce saindo do forno.</h2>
+          </div>
+          <p class="lead">Tudo para o café ser uma pausa de verdade, do primeiro espresso ao fim da tarde.</p>
+        </div>
+        <ul class="servicos__grade">
+          <li class="servico revelar"><span class="servico__icone"><img src="assets/img/icones/cafe.svg" alt="" width="42" height="44"></span><h3>Café especial</h3><p>Do espresso ao cappuccino de aveia, com o grão do mês.</p></li>
+          <li class="servico revelar" style="--atraso:.06s"><span class="servico__icone"><img src="assets/img/icones/cafe-coado.svg" alt="" width="35" height="47"></span><h3>Café coado</h3><p>Coado do dia no V60, passado na hora.</p></li>
+          <li class="servico revelar" style="--atraso:.12s"><span class="servico__icone"><img src="assets/img/icones/bolos-e-doces.svg" alt="" width="46" height="34"></span><h3>Bolos e doces</h3><p>Confeitaria artesanal, com metade vegana.</p></li>
+          <li class="servico revelar" style="--atraso:.18s"><span class="servico__icone"><img src="assets/img/icones/brunch.svg" alt="" width="57" height="40"></span><h3>Brunch</h3><p>Para começar o dia sem pressa.</p></li>
+          <li class="servico revelar"><span class="servico__icone"><img src="assets/img/icones/para-viagem.svg" alt="" width="35" height="46"></span><h3>Para viagem</h3><p>Pediu, levou: o farol vai junto no copo.</p></li>
+          <li class="servico revelar" style="--atraso:.06s"><span class="servico__icone"><img src="assets/img/icones/wi-fi.svg" alt="" width="46" height="36"></span><h3>Wi-fi</h3><p>Pode abrir o notebook e ficar mais um pouco.</p></li>
+          <li class="servico revelar" style="--atraso:.12s"><span class="servico__icone"><img src="assets/img/icones/tomada.svg" alt="" width="43" height="43"></span><h3>Tomada</h3><p>Para carregar o celular enquanto a conversa rende.</p></li>
+          <li class="servico revelar" style="--atraso:.18s"><span class="servico__icone"><img src="assets/img/icones/fim-de-tarde.svg" alt="" width="51" height="32"></span><h3>Fim de tarde</h3><p>Hora do Farol: café coado + doce do dia, das 17h às 19h.</p></li>
+        </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vitrine -->
+    <section class="secao vitrine" id="vitrine" aria-labelledby="titulo-vitrine">
+      <div class="toldo revelar" aria-hidden="true"></div>
+      <div class="container">
+        <div class="secao__topo vitrine__topo">
+          <div class="revelar">
+            <p class="sobrelinha">Da vitrine</p>
+            <h2 class="titulo-1" id="titulo-vitrine">Doces da casa e cafés especiais</h2>
+            <p class="lead vitrine__lead">Metade do cardápio é vegana. Escolha pelo sabor: o selo avisa o resto.</p>
+          </div>
+          <div class="filtros revelar" role="group" aria-label="Filtrar a vitrine" style="--atraso:.1s">
+            <button class="filtro" type="button" data-filtro="todos" aria-pressed="true">Tudo</button>
+            <button class="filtro" type="button" data-filtro="vegano" aria-pressed="false"><span class="selo" aria-hidden="true"><img src="assets/img/selos/vegano.svg" alt="" width="24" height="24"></span>Vegano</button>
+            <button class="filtro" type="button" data-filtro="vegetariano" aria-pressed="false"><span class="selo" aria-hidden="true"><img src="assets/img/selos/vegetariano.svg" alt="" width="24" height="24"></span>Vegetariano</button>
+            <button class="filtro" type="button" data-filtro="sem-acucar" aria-pressed="false"><span class="selo" aria-hidden="true"><img src="assets/img/selos/sem-acucar.svg" alt="" width="24" height="24"></span>Sem açúcar</button>
+          </div>
+        </div>
+        <p class="vitrine__aviso" data-filtro-aviso aria-live="polite"></p>
+
+        <div class="vitrine__grade">
+          <aside class="bolo revelar" aria-label="Bolo do dia">
+            <div class="bolo__cartao">
+              <span class="selo selo--grande bolo__selo" title="Vegano"><img src="assets/img/selos/vegano.svg" alt="Vegano" width="24" height="24"></span>
+              <p class="sobrelinha bolo__sobrelinha">Bolo do dia</p>
+              <p class="bolo__titulo">Laranja com calda de chocolate</p>
+              <p class="bolo__meta">Feito hoje · consumir em até 3 dias</p>
+            </div>
+            <a class="btn btn--luz bolo__botao" href="cardapio/" data-cardapio>Ver cardápio completo <span class="seta" aria-hidden="true">→</span></a>
+          </aside>
+
+          <div class="lista revelar" style="--atraso:.08s">
+            <div class="grupo" data-grupo>
+              <h3 class="grupo__titulo">Cafés especiais</h3>
+              <ul>
+                <li class="item" data-item data-tags="" style="view-transition-name:item-espresso"><p class="item__nome">Espresso</p><p class="item__desc">Grão do mês, extração curta.</p></li>
+                <li class="item" data-item data-tags="" style="view-transition-name:item-coado"><p class="item__nome">Coado do dia</p><p class="item__desc">Método V60, com notas de chocolate e caramelo.</p></li>
+                <li class="item" data-item data-tags="vegano" style="view-transition-name:item-cappuccino"><p class="item__nome">Cappuccino de aveia <span class="selo" title="Vegano"><img src="assets/img/selos/vegano.svg" alt="vegano" width="24" height="24"></span></p><p class="item__desc">Com canela e cacau.</p></li>
+              </ul>
+            </div>
+            <div class="grupo" data-grupo>
+              <h3 class="grupo__titulo">Doces da casa</h3>
+              <ul>
+                <li class="item" data-item data-tags="vegano" style="view-transition-name:item-laranja"><p class="item__nome">Bolo de laranja <span class="selo" title="Vegano"><img src="assets/img/selos/vegano.svg" alt="vegano" width="24" height="24"></span></p><p class="item__desc">Com calda de chocolate.</p></li>
+                <li class="item" data-item data-tags="vegano sem-acucar" style="view-transition-name:item-banana"><p class="item__nome">Bolo de banana <span class="selo" title="Vegano"><img src="assets/img/selos/vegano.svg" alt="vegano" width="24" height="24"></span><span class="selo" title="Sem açúcar adicionado"><img src="assets/img/selos/sem-acucar.svg" alt="sem açúcar adicionado" width="24" height="24"></span></p><p class="item__desc">Doce da própria banana, sem açúcar adicionado.</p></li>
+                <li class="item" data-item data-tags="vegetariano" style="view-transition-name:item-limao"><p class="item__nome">Torta de limão <span class="selo" title="Vegetariano"><img src="assets/img/selos/vegetariano.svg" alt="vegetariano" width="24" height="24"></span></p><p class="item__desc">Merengue maçaricado.</p></li>
+                <li class="item" data-item data-tags="vegetariano" style="view-transition-name:item-goiaba"><p class="item__nome">Cheesecake de goiaba <span class="selo" title="Vegetariano"><img src="assets/img/selos/vegetariano.svg" alt="vegetariano" width="24" height="24"></span></p><p class="item__desc">Com calda de goiaba.</p></li>
+                <li class="item" data-item data-tags="vegano" style="view-transition-name:item-brownie"><p class="item__nome">Brownie de cacau <span class="selo" title="Vegano"><img src="assets/img/selos/vegano.svg" alt="vegano" width="24" height="24"></span></p><p class="item__desc">Com castanha-do-pará.</p></li>
+                <li class="item" data-item data-tags="" style="view-transition-name:item-croissant"><p class="item__nome">Croissant na manteiga</p><p class="item__desc">Massa folhada, casquinha dourada.</p></li>
+              </ul>
+            </div>
+            <p class="legenda">
+              <span><span class="selo" aria-hidden="true"><img src="assets/img/selos/vegano.svg" alt="" width="24" height="24"></span>vegano</span>
+              <span><span class="selo" aria-hidden="true"><img src="assets/img/selos/vegetariano.svg" alt="" width="24" height="24"></span>vegetariano</span>
+              <span><span class="selo" aria-hidden="true"><img src="assets/img/selos/sem-acucar.svg" alt="" width="24" height="24"></span>sem açúcar adicionado</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mural: as fotos entram pelo config.js; os quadros "Sua foto aqui" completam o mural. -->
+    <section class="secao secao--farol mural" id="mural" aria-labelledby="titulo-mural">
+      <div class="container">
+        <div class="mural__topo">
+          <div class="mural__texto">
+            <p class="sobrelinha revelar">Mural do Farol</p>
+            <h2 class="titulo-1 revelar" id="titulo-mural">Mostre você onde a luz acende.</h2>
+            <p class="lead revelar" style="--atraso:.06s">Tirou uma foto aqui? Coloque no mural você mesmo: toque em “Colocar minha foto” e escolha a foto do celular. Não precisa de cadastro.</p>
+          </div>
+          <div class="mural__chamada revelar" style="--atraso:.12s">
+            <p class="mural__hashtag">#OndeALuzAcende</p>
+            <div class="mural__acoes">
+              <a class="btn btn--luz" href="https://padlet.com/ofarolguaratuba/mural-do-farol-ondealuzacende-s026apmt4cumbvt5yqfg" target="_blank" rel="noopener">Colocar minha foto <span class="seta" aria-hidden="true">↗</span></a>
+              <button class="btn btn--contorno" type="button" data-copiar="#OndeALuzAcende" data-copiar-aviso="Hashtag copiada. Agora é só postar!">Copiar hashtag</button>
+            </div>
+            <a class="mural__avaliar" href="#mural" target="_blank" rel="noopener" data-avaliacao hidden>Deixar uma avaliação no Google <span aria-hidden="true">↗</span></a>
+            <p class="mural__nota">As fotos aparecem depois de aprovadas pela equipe do Farol. Publique só fotos suas ou de quem autorizou.</p>
+          </div>
+        </div>
+        <!-- Mural no Padlet: as fotos são enviadas e aprovadas lá, e aparecem aqui -->
+        <div class="mural__quadro revelar">
+          <iframe src="https://padlet.com/embed/s026apmt4cumbvt5yqfg" title="Mural do Farol: fotos dos clientes com #OndeALuzAcende" loading="lazy" allow="camera; clipboard-write" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <p class="mural__abrir"><a href="https://padlet.com/ofarolguaratuba/mural-do-farol-ondealuzacende-s026apmt4cumbvt5yqfg" target="_blank" rel="noopener">Abrir o mural em tela cheia <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
+
+    <!-- Hora do Farol -->
+    <section class="secao secao--luz hora" id="hora-do-farol" aria-labelledby="titulo-hora">
+      <div class="container hora__grade">
+        <div class="hora__texto">
+          <p class="sobrelinha revelar">O ritual da casa · 17h às 19h</p>
+          <h2 class="titulo-1 revelar" id="titulo-hora">A luz acende no fim da tarde.</h2>
+          <p class="lead revelar" style="--atraso:.08s">Café coado + doce do dia, num horário fixo, de terça a domingo. É quando o café mais recebe gente: quem sai do trabalho, quem vem do treino, quem passeia pelo centro depois da praia.</p>
+          <div class="contagem revelar" data-contagem style="--atraso:.16s">
+            <p class="contagem__rotulo" data-contagem-rotulo>Hora do Farol</p>
+            <p class="contagem__valor" data-contagem-valor>Das 17h às 19h</p>
+            <p class="contagem__sub" data-contagem-sub>Café coado + doce do dia.</p>
+          </div>
+        </div>
+        <div class="hora__sol revelar" style="--atraso:.1s">
+          <svg class="sol" viewBox="0 0 400 320" aria-hidden="true" focusable="false">
+            <defs>
+              <mask id="mascara-sol" maskUnits="userSpaceOnUse" x="-50" y="-50" width="500" height="600">
+                <rect x="-50" y="-50" width="500" height="600" fill="#fff"/>
+                <rect x="-50" y="210" width="500" height="10" fill="#000"/>
+                <rect x="-50" y="234" width="500" height="9" fill="#000"/>
+                <rect x="-50" y="256" width="500" height="8" fill="#000"/>
+                <rect x="-50" y="276" width="500" height="280" fill="#000"/>
+              </mask>
+              <path id="onda-sol" d="M-174 0C-159.5-5.07-145-5.07-130.5 0S-101.5 5.07-87 0-58-5.07-43.5 0-14.5 5.07 0 0 29-5.07 43.5 0 72.5 5.07 87 0 116-5.07 130.5 0 159.5 5.07 174 0 203-5.07 217.5 0 246.5 5.07 261 0 290-5.07 304.5 0 333.5 5.07 348 0 377-5.07 391.5 0 420.5 5.07 435 0 464-5.07 478.5 0 507.5 5.07 522 0" fill="none" stroke="#F5EEE2" stroke-opacity=".4" stroke-width="2.7" stroke-linecap="round"/>
+            </defs>
+            <g mask="url(#mascara-sol)">
+              <g data-sol><circle cx="200" cy="150" r="122" fill="#F2B440"/></g>
+            </g>
+            <!-- o sol se põe atrás do mar (padrão Ondas, em Azul Maré) -->
+            <rect x="-60" y="276" width="520" height="100" fill="#1F4268"/>
+            <g class="sol__ondas">
+              <use href="#onda-sol" y="291"/>
+              <use href="#onda-sol" y="317"/>
+              <use href="#onda-sol" y="343"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <div class="rodape__faixas" aria-hidden="true"></div>
+    <div class="container rodape__grade">
+      <img class="rodape__logo" src="assets/img/logo/logo-vertical-negativo.svg" alt="Cafeteria O Farol" width="265" height="227" loading="lazy">
+      <div class="rodape__texto">
+        <p class="rodape__assinatura">Sempre uma luz acesa.</p>
+        <p>R. Cap. João Pedro, 158 · Centro · Guaratuba, PR</p>
+        <p>Terça a domingo, das 13h30 às 20h30. Hora do Farol, das 17h às 19h.</p>
+      </div>
+      <nav class="rodape__links" aria-label="Rodapé">
+        <a href="cardapio/" data-cardapio>Cardápio</a>
+        <a href="https://wa.me/message/LRYPQLJEQ4PVL1" target="_blank" rel="noopener">Pedidos pelo WhatsApp ↗</a>
+        <a href="#visite">Como chegar</a>
+        <a href="#mural">Mural do Farol</a>
+        <a href="#inicio">Voltar ao topo ↑</a>
+      </nav>
+    </div>
+    <div class="container rodape__pe">
+      <p>© <span data-ano>2026</span> Cafeteria O Farol · Guaratuba, PR. A cafeteria da Amplaeduca.</p>
+      <p>Identidade visual e design: Ana Luiza Nespolo</p>
+    </div>
+    <div class="rodape__ondas" aria-hidden="true"></div>
+  </footer>
 </body>
 </html>

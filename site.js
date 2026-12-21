@@ -45,8 +45,6 @@
 
   // stickers arrastáveis (mouse, toque e teclado)
   $$('.drag').forEach(s => {
-    s.tabIndex = 0; s.setAttribute('role', 'button');
-    s.setAttribute('aria-label', (s.alt || 'Sticker') + '. Arraste ou use as setas para mover');
     s.dataset.x = 0; s.dataset.y = 0; s.dataset.ox = 0; s.dataset.oy = 0;
     const move = (x, y) => { s.dataset.x = x; s.dataset.y = y; s.dataset.moved = 1; s.style.translate = `${x + +s.dataset.ox}px ${y + +s.dataset.oy}px`; };
     s.addEventListener('pointerdown', e => {
@@ -55,10 +53,6 @@
       const mv = ev => move(ev.clientX - sx, ev.clientY - sy);
       const up = () => { s.classList.remove('grabbing'); s.removeEventListener('pointermove', mv); s.removeEventListener('pointerup', up); s.removeEventListener('pointercancel', up); };
       s.addEventListener('pointermove', mv); s.addEventListener('pointerup', up); s.addEventListener('pointercancel', up);
-    });
-    s.addEventListener('keydown', e => {
-      const d = { ArrowLeft: [-12, 0], ArrowRight: [12, 0], ArrowUp: [0, -12], ArrowDown: [0, 12] }[e.key];
-      if (d) { e.preventDefault(); move(+s.dataset.x + d[0], +s.dataset.y + d[1]); }
     });
   });
   $$('[data-tidy]').forEach(b => b.addEventListener('click', () => {

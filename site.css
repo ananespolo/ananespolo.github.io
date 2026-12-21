@@ -2,19 +2,19 @@
 :root{
   color-scheme:dark;
   --bg:#1A1314;--card:#2A1F21;--ink:#F6EEEA;--mute:#CDBDB8;--line:#46363A;--acc:#FF8A4C;--bar:#3a2c2f;--title:#F6EEEA; /* escuro (padrão) */
-  --orange:#FB6A2C; --orange-d:#D65302;
+  --orange:#FB6A2C; --orange-d:#CB4F02;
   --pink:#FD3DB5; --pink-l:#FFB8DC; --wine:#8C1946; --lilac:#E25DF8;
   --r:32px; --shadow:0 18px 40px -18px rgb(32 23 23/.35);
 }
-:root[data-tema=light]{color-scheme:light;--bg:#EFEEEC;--card:#FFFFFF;--ink:#201717;--mute:#5C4A48;--line:#E2DCD8;--acc:#D65302;--bar:#F3EEEA;--title:#201717;}:root[data-tema=dark]{color-scheme:dark}
+:root[data-tema=light]{color-scheme:light;--bg:#EFEEEC;--card:#FFFFFF;--ink:#201717;--mute:#5C4A48;--line:#E2DCD8;--acc:#CB4F02;--bar:#F3EEEA;--title:#201717;}:root[data-tema=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{background-color:var(--bg);scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}
-body{margin:0;color:var(--ink);font:16.5px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip;background:transparent}
+body{margin:0;color:var(--ink);font:16.5px/1.6 Poppins,system-ui,sans-serif;overflow:clip;background:transparent}
 .theme{width:48px;height:48px;border-radius:50%;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer;display:grid;place-items:center;flex:none}
 .theme .moon{display:none}:root[data-tema=light] .theme .moon{display:block}:root[data-tema=light] .theme .sun{display:none}
 .btn.li{background:#0A66C2;color:#fff}.btn.li:hover{box-shadow:0 8px 0 -2px var(--wine)}
-h1,h2,h3{font-family:Oswald,Impact,sans-serif;font-weight:700;line-height:.95;margin:0;text-transform:uppercase;color:var(--acc)}
-h2{font-size:clamp(44px,9vw,124px)}h3{font-size:clamp(26px,3vw,40px);line-height:1.05}
+h1,h2,h3{font-family:Oswald,Impact,sans-serif;font-weight:700;line-height:1.2;margin:0;text-transform:uppercase;color:var(--acc)}
+h2{font-size:clamp(44px,9vw,124px)}h3{font-size:clamp(26px,3vw,40px);line-height:1.2}
 p{margin:0 0 14px}a{color:inherit}img{max-width:100%;height:auto;display:block}
 .wrap{max-width:1240px;margin-inline:auto;padding-inline:max(4vw,16px)}
 .band{padding-block:clamp(64px,9vw,128px);position:relative}
@@ -34,7 +34,7 @@ p{margin:0 0 14px}a{color:inherit}img{max-width:100%;height:auto;display:block}
 .btn.ink{background:var(--ink);color:var(--bg)}
 .tag{display:inline-block;font:700 clamp(15px,1.5vw,19px)/1 Raleway,sans-serif;padding:10px 20px;border-radius:99px;white-space:nowrap;transition:transform .2s}
 .tag:hover{transform:rotate(0) scale(1.06)!important}
-.t-pink{background:var(--pink);color:#fff}.t-pinkl{background:var(--pink-l);color:var(--wine)}.t-wine{background:var(--wine);color:#fff}
+.t-pink{background:var(--pink);color:#201717}.t-pinkl{background:var(--pink-l);color:var(--wine)}.t-wine{background:var(--wine);color:#fff}
 .t-orange{background:var(--orange);color:#201717}.t-lilac{background:var(--lilac);color:#201717}
 .chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
 .chips li{border:1.5px solid currentColor;border-radius:99px;padding:6px 14px;font-size:14px}
@@ -70,7 +70,8 @@ p{margin:0 0 14px}a{color:inherit}img{max-width:100%;height:auto;display:block}
 .brand{font:700 26px Oswald,sans-serif;color:var(--acc);text-decoration:none;margin-right:auto}
 .nav{display:flex;gap:6px;align-items:center}
 .nav a:not(.btn){text-decoration:none;padding:10px 12px;border-radius:99px;font-weight:500}
-.nav a:not(.btn):hover,.nav a[aria-current]{background:var(--card)}
+.nav a:not(.btn):hover,.nav a:not(.btn)[aria-current]{background:var(--card)}
+.nav a.btn[aria-current]{background:var(--orange-d);color:#fff}
 .menu-btn{display:none;width:48px;height:48px;border-radius:50%;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer}
 @media(max-width:760px){.menu-btn{display:grid;place-items:center}
   .nav{position:fixed;inset:72px 12px auto;flex-direction:column;align-items:stretch;background:var(--card);border-radius:24px;padding:12px;box-shadow:var(--shadow);display:none}
@@ -81,8 +82,9 @@ p{margin:0 0 14px}a{color:inherit}img{max-width:100%;height:auto;display:block}
 .foot{padding:28px 0 40px;font-size:14px;color:var(--mute)}.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .toast{visibility:hidden;position:fixed;left:50%;bottom:24px;translate:-50% 140%;background:var(--ink);color:var(--bg);padding:14px 22px;border-radius:99px;font-weight:600;z-index:80;transition:translate .3s}
 .toast.show{translate:-50% 0;visibility:visible}
-.reveal{opacity:0;translate:0 28px;transition:opacity .6s,translate .6s}.reveal.in{opacity:1;translate:0 0}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;translate:none}}
+/* conteúdo sempre visível: a animação só desloca o bloco, nunca esconde */
+.js .reveal{translate:0 28px;transition:translate .6s}.js .reveal.in{translate:0 0}
+@media (prefers-reduced-motion:reduce){.js .reveal{translate:none}}
 
 /* contato (todas as páginas) */
 .contact{overflow:visible}
@@ -129,3 +131,20 @@ figure{margin:0}figcaption{font-size:14px;color:var(--mute);padding:12px 6px 2px
 
 /* iPhone: botões sem cor própria herdam a cor do texto (o Safari usa azul por padrão) */
 button{color:inherit}
+
+/* títulos brancos no tema claro: contorno laranja para continuarem legíveis */
+:root[data-tema=light] .about h2,:root[data-tema=light] .contact h2{text-shadow:2px 0 0 var(--orange-d),-2px 0 0 var(--orange-d),0 2px 0 var(--orange-d),0 -2px 0 var(--orange-d),1.5px 1.5px 0 var(--orange-d),-1.5px 1.5px 0 var(--orange-d),1.5px -1.5px 0 var(--orange-d),-1.5px -1.5px 0 var(--orange-d),0 5px 0 rgb(140 25 70/.35)}
+
+/* impressão e "salvar como PDF" */
+@media print{
+  :root,:root[data-tema]{color-scheme:light;--bg:#fff;--card:#fff;--ink:#201717;--mute:#5C4A48;--line:#E2DCD8;--acc:#CB4F02;--title:#201717}
+  html,body{background:#fff!important;overflow:visible!important}
+  body{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .reveal{translate:none!important}
+  .top,.progress,.st,.toast,.skip,.hint,.toc,.lb,.pop{display:none!important}
+  .glow::before,.glow-pink::before{display:none}
+  .about h2,.contact h2{color:#201717!important;text-shadow:none!important}
+  .band{padding-block:28px}
+  .card,.bento,.fig,figure,.proj{break-inside:avoid;box-shadow:none}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:12px;color:#5C4A48}
+}

@@ -2,7 +2,7 @@
 .chero{margin-top:-72px;padding:120px 0 72px;position:relative}
 .back{display:inline-flex;align-items:center;gap:6px;color:var(--acc);font-weight:600;font-size:15px;text-decoration:none;min-height:44px}
 .back:hover{text-decoration:underline}
-.chero h1{font-size:clamp(72px,13vw,190px);line-height:.88;margin:14px 0 22px}
+.chero h1{font-size:clamp(72px,13vw,190px);line-height:1.15;margin:14px 0 22px}
 .chero .tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
 .chero .row{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:end}
 .chero .ctas{display:flex;flex-wrap:wrap;gap:10px}
