@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mimô · estudo de caso · Analu Nespolo</title>
+<meta name="description" content="Do nome à caixa de Natal: marca, manual de 19 páginas, Instagram, embalagens e site de encomendas de uma confeitaria artesanal do litoral do Paraná.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Analu Nespolo">
+<meta property="og:url" content="https://ananespolo.github.io/mimo.html">
+<meta property="og:title" content="Mimô · estudo de caso · Analu Nespolo">
+<meta property="og:description" content="Do nome à caixa de Natal: marca, manual de 19 páginas, Instagram, embalagens e site de encomendas de uma confeitaria artesanal do litoral do Paraná.">
+<meta property="og:image" content="https://ananespolo.github.io/mimo-og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sacola e caixas marrons e rosa da Mimô Confeitaria Artesanal com cookies">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ananespolo.github.io/mimo.html">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link crossorigin="anonymous" referrerpolicy="no-referrer" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Poppins:wght@400;500;600&family=Raleway:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="case.css">
+<script>document.documentElement.classList.add("js");try{const t=localStorage.getItem("tema");if(t==="light"||t==="dark")document.documentElement.dataset.tema=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Analu Nespolo</a>
+    <button class="theme" type="button" aria-label="Trocar entre tema claro e escuro"><svg class="moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="currentColor"/></svg><svg class="sun" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+    <nav class="nav" id="menu" aria-label="Principal"><a href="index.html#projetos">Projetos</a><a href="sobre.html">Minha história</a><a class="btn" href="#contato">Fale comigo</a></nav>
+  </div>
+</header>
+
+<main id="conteudo">
+<style>
+.sv{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px}
+.sv .c3{grid-column:span 3}.sv .c4{grid-column:span 4}.sv .c5{grid-column:span 5}.sv .c6{grid-column:span 6}.sv .c7{grid-column:span 7}.sv .c8{grid-column:span 8}.sv .c12{grid-column:span 12}
+@media(max-width:860px){.sv>*{grid-column:span 12!important}.sv>.c3{grid-column:span 6!important}}
+.lead2{font:700 clamp(32px,4.6vw,60px)/1.08 Oswald,sans-serif;margin-bottom:28px;max-width:20em}
+.nomes li{border-color:var(--line);color:var(--mute)}.nomes li.sim{background:#592C24;border-color:#592C24;color:#F7EDE0;font-weight:600}
+.passo{display:none;margin:18px 0 0}.passo.on{display:block}
+.marca{display:grid;place-items:center;border-radius:20px;min-height:220px;padding:28px}
+.marca img{border-radius:0!important;width:min(78%,420px)!important}
+.pal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-radius:20px;overflow:hidden}
+.pal div{padding:90px 14px 16px;font-size:13px;line-height:1.4}.pal b{display:block;font-size:15px}
+@media(max-width:700px){.pal{grid-template-columns:repeat(3,minmax(0,1fr))}.pal div{padding-top:48px}}
+.manual{display:flex;flex-direction:column;justify-content:space-between}
+.manual .n{font:700 clamp(110px,14vw,200px)/.8 Oswald,sans-serif;color:var(--acc);align-self:flex-end}
+.dec{background:var(--wine);color:#fff;border-radius:48px;padding:clamp(28px,5vw,72px);position:relative}
+.dec h2{color:#fff;font-size:clamp(40px,5.4vw,72px)}
+.dec .over{color:var(--pink-l);text-transform:uppercase;letter-spacing:.06em;font-size:15px}
+.dec .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;margin-top:32px}
+.dec .rotulo{display:grid;place-items:center;border-radius:28px;aspect-ratio:5/3.4;transition:background .35s}
+.dec .rotulo img{width:72%}
+.dec .opts{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.dec .opts button{min-height:48px;padding:6px 18px 6px 8px;border-radius:99px;border:2px solid #fff;background:transparent;color:#fff;font:500 15px Poppins,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:10px}
+.dec .opts i{width:30px;height:30px;border-radius:50%;border:2px solid #fff}
+.dec .opts button[aria-pressed=true]{background:#fff;color:var(--wine)}
+.dec .ans{min-height:3.2em;font-size:17px}
+@media(max-width:860px){.dec .cols{grid-template-columns:1fr}}
+.linha{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;counter-reset:l;padding:0;margin:0;list-style:none}
+.linha li{counter-increment:l}.linha img{border-radius:12px;width:100%}.linha p{font-size:14px;margin:12px 0 0;color:var(--mute)}
+.linha b{display:block;color:var(--ink)}.linha b::before{content:counter(l) ". "}
+.linha li:last-child .fig{outline:4px solid var(--pink)}
+@media(max-width:900px){.linha{grid-template-columns:1fr 1fr}}
+.par{display:grid;grid-template-columns:1fr 1fr;gap:10px}.par div{position:relative}
+.par span{display:inline-block;margin:2px 0 8px 4px;font:600 13px Poppins,sans-serif;background:#201717;color:#fff;border-radius:99px;padding:4px 12px}
+.par div+div span{background:var(--pink);color:#201717}
+.ad{position:relative;border-radius:18px;overflow:hidden;--p:50%}
+.ad img{width:100%;border-radius:0!important}.ad .d{position:absolute;inset:0;height:100%;clip-path:inset(0 0 0 var(--p))}
+.ad::after{content:"";position:absolute;top:0;bottom:0;left:var(--p);width:4px;margin-left:-2px;background:#fff;box-shadow:0 0 8px rgb(0 0 0/.4);pointer-events:none}
+.ad input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}
+.ad:has(input:focus-visible){outline:3px solid var(--pink);outline-offset:3px}
+.ad em{position:absolute;bottom:12px;font:600 13px Poppins,sans-serif;background:#201717;color:#fff;border-radius:99px;padding:4px 12px;pointer-events:none}
+table.quem{width:100%;border-collapse:collapse;font-size:16px}
+.quem th,.quem td{text-align:left;vertical-align:top;padding:16px 14px 16px 0;border-top:1px solid var(--line)}
+.quem thead th{border-top:0;font-size:14px;color:var(--mute)}
+@media(max-width:700px){.quem thead{position:absolute;left:-999px}.quem tr{display:block;border-top:1px solid var(--line);padding:14px 0}.quem th,.quem td{display:block;border:0;padding:3px 0}.quem td::before{content:attr(data-l) ": ";color:var(--mute);font-size:14px}}
+.glow .sec-desc,.glow-pink .sec-desc,.glow .small{color:var(--ink)}.quem th[scope=row]{font:600 16px/1.5 Poppins,sans-serif;color:var(--title);text-transform:none;letter-spacing:0;white-space:nowrap}
+.lista{padding-left:1.2em;margin:0}.lista li{margin-bottom:10px}
+</style>
+<section class="chero">
+  <div class="wrap">
+    <a class="back" href="index.html#projetos">← Todos os projetos</a>
+    <div class="tags"><span class="tag t-orange" style="rotate:-3deg">Nome e identidade visual</span><span class="tag t-pink" style="rotate:2deg">Embalagens</span><span class="tag t-pinkl" style="rotate:-2deg">Instagram</span><span class="tag t-wine" style="rotate:3deg">Site de encomendas</span></div>
+    <h1 style="margin-top:44px">Mimô</h1>
+    <div class="row">
+      <p class="lede" style="margin:0">Uma confeitaria artesanal do litoral do Paraná que ainda não tinha nem nome. Este caso mostra o caminho inteiro, do primeiro “como vai se chamar?” até a caixa de Natal, com o que eu escolhi e o que eu joguei fora.</p>
+      <div class="ctas"><a class="btn" href="#logo">Ver o processo</a><a class="btn alt" href="#site">Ir para o UX/UI</a></div>
+    </div>
+    <p class="read">Leitura de uns 8 minutos.</p>
+    <div class="facts">
+      <div class="bento b-orange"><h3>Cliente</h3><p>Mimô Confeitaria Artesanal, só sob encomenda · Matinhos, Guaratuba e Pontal do Paraná</p></div>
+      <div class="bento b-pink"><h3>Meu papel</h3><p>Direção de criação: briefing, escolha do nome, do logo e das cores, curadoria de cada peça e decisões do site</p></div>
+      <div class="bento b-pinkl"><h3>Entregas</h3><p>Nome, logo em 2 versões, cores, fontes, manual de 19 páginas, etiquetas, 9 posts, embalagens, especial de Natal e site</p></div>
+      <div class="bento b-wine"><h3>Ano</h3><p>2026</p></div>
+    </div>
+    <div class="cover">
+      <img src="mimo-capa.webp" alt="Sacola marrom com alças rosa, caixa marrom e caixa rosa da Mimô, com um prato de cookies" width="1600" height="893">
+      <span class="tag t-lilac" style="position:absolute;left:-10px;top:-18px;rotate:-6deg">um mimo para você</span>
+      <img aria-hidden="true" class="st drag hide-sm" src="s-flor-laranja.webp" alt="" style="width:96px;right:-16px;bottom:-30px">
+    </div>
+    <p style="margin-top:20px"><span class="ia"><b>Feito com IA</b>Fotos de embalagem criadas no Nano Banana, com o logo verdadeiro aplicado depois. Os cookies desta foto são ilustrativos.</span></p>
+  </div>
+</section>
+
+<nav class="toc" aria-label="Seções deste estudo de caso"><div class="wrap">
+  <a href="#ponto">Início</a><a href="#nome">Nome</a><a href="#logo">Logo</a><a href="#cor">Cor</a><a href="#sistema">Sistema visual</a><a href="#etiquetas">Etiquetas</a><a href="#instagram">Instagram</a><a href="#site">Site</a><a href="#embalagens">Embalagens</a><a href="#natal">Natal</a><a href="#ia">Eu e a IA</a><a href="#levo">O que eu levo</a>
+</div></nav>
+
+<section class="band" id="ponto">
+  <div class="wrap split">
+    <div class="reveal"><h2>Ponto de partida</h2><p class="sec-desc">Um pedido curto e uma vontade clara.</p></div>
+    <div class="card reveal">
+      <p class="big-lead">O briefing cabia em uma frase: uma confeitaria afetiva, meiga, com tons pastel puxados para o marrom, que transparecesse coisas doces.</p>
+      <p>A especialidade da casa são as carolinas, mas o cardápio tem também cookies, docinhos e sobremesas. São 17 doces, feitos sob encomenda.</p>
+      <p>O risco era cair no lugar-comum: confeitaria “fofa” costuma virar rosa-bebê, letra enrolada e cupcake no logo. Eu queria carinho, mas com cara de presente caprichado.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="nome">
+  <div class="wrap">
+    <div class="head2 reveal"><h2>Nome</h2><p class="sec-desc">Mais de 200 nomes na mesa para ficar com um de quatro letras.</p></div>
+    <div class="grid g2">
+      <div class="card reveal">
+        <p>Explorei por caminhos: afeto, casa e memória, tons de marrom, carolinas, brigadeiro, cookies e nomes próprios. Um trocadilho com “cookie” chegou a ser o meu favorito.</p>
+        <ul class="chips nomes" style="margin-top:18px"><li>Colo Doce</li><li>Doce Cafuné</li><li>Xodó</li><li>Canelinha</li><li>Lacinho</li><li>Cacauê</li><li>Caramelinho</li><li>Avelã</li><li>Ursinho de Mel</li><li>Carolinha</li><li>Colherinha</li><li>Farelinho</li><li>Fornadinha</li><li>Três Mimos</li><li class="sim">Mimô</li></ul>
+      </div>
+      <div class="card reveal">
+        <p class="big-lead">Mimô vem de “mimo”: o agrado que a gente leva para alguém.</p>
+        <p>É curto, fácil de falar e não prende a marca a um doce só. Isso fez diferença: depois entraram no cardápio cheesecake, brownie e pudim, e o nome continuou servindo.</p>
+        <p>A assinatura também mudou no caminho. Começou como “Doces &amp; Lembrancinhas” e virou “Confeitaria Artesanal”, que diz de cara o que a Mimô faz.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band glow" id="logo" style="--gx:50%;--gy:40%">
+  <div class="wrap">
+    <div class="head2 reveal"><h2>Logo</h2><p class="sec-desc">Quatro rodadas e 35 propostas. Em rosa, o que passou para a rodada seguinte.</p></div>
+    <div class="tabs" role="tablist" aria-label="Rodadas de logo" data-tabs="rodadas">
+      <button role="tab" aria-selected="true" data-src="mimo-rodada1.webp" data-alt="Seis primeiras propostas de logo, com as de fita, caligrafia e etiqueta marcadas" data-passo="0">1ª rodada</button>
+      <button role="tab" aria-selected="false" data-src="mimo-rodada2.webp" data-alt="Nove refinamentos, com o rótulo cheio marcado" data-passo="1">2ª rodada</button>
+      <button role="tab" aria-selected="false" data-src="mimo-rodada3.webp" data-alt="Oito formatos novos ao lado do rótulo escolhido" data-passo="2">3ª rodada</button>
+      <button role="tab" aria-selected="false" data-src="mimo-rodada4.webp" data-alt="Doze variações do rótulo, com o contorno duplo e a versão horizontal marcados" data-passo="3">4ª rodada</button>
+    </div>
+    <div class="fig screen reveal" role="tabpanel" id="rodadas"><img src="mimo-rodada1.webp" alt="Seis primeiras propostas de logo, com as de fita, caligrafia e etiqueta marcadas" width="1600" height="1000"></div>
+    <div aria-live="polite"><p class="passo lede on">Seis caminhos bem diferentes: laço, fita, caligrafia, selo, carolina e etiqueta. Segui com três: fita, caligrafia e etiqueta. A carolina no lugar do “o” era simpática, mas ficou de fora.</p><p class="passo lede">Três variações de cada caminho. Só uma me convenceu: o rótulo cheio, com moldura de cantos recortados, como etiqueta de confeitaria antiga. Pedi para refazer o resto.</p><p class="passo lede">Oito formatos novos para desafiar a favorita: oval, biscoito, vitrine, caixa, faixa, bombom, tag e monograma. Nenhum ganhou dela. Foi aí que tive certeza.</p><p class="passo lede">Parei de procurar outra ideia e abri a escolhida em doze versões: sem preenchimento, em outras cores e sem caixa. Ficaram duas: o contorno duplo para ser o logo principal e a horizontal para os usos discretos.</p></div>
+    <p class="small" style="margin-top:8px">Os quadros já aparecem com o marrom final, escolhido depois.</p>
+    <div class="grid g2" style="margin-top:36px">
+      <figure class="fig reveal"><div class="marca" style="background:#592C24"><img src="mimo-logo-principal-baunilha.webp" alt="Logo principal da Mimô com moldura dupla, em baunilha sobre marrom" width="900" height="525" loading="lazy"></div><figcaption>Principal: para caixas, sacolas, capas e foto de perfil.</figcaption></figure>
+      <figure class="fig reveal"><div class="marca" style="background:#E8C3BC"><img src="mimo-logo-discreta-trufa.webp" alt="Logo horizontal da Mimô em marrom sobre rosa" width="900" height="152" loading="lazy"></div><figcaption>Horizontal: para etiquetas, tags, site e assinatura dos posts.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="cor" style="padding-top:0">
+  <div class="wrap">
+    <div class="dec reveal">
+      <p class="over">Uma decisão que eu defendo</p><h2>O marrom precisava ter gosto de chocolate</h2>
+      <div class="cols">
+        <div class="rotulo" id="rotulo" style="background:#592C24"><img src="mimo-logo-principal-baunilha.webp" alt="Logo da Mimô sobre o marrom selecionado" width="900" height="525" loading="lazy"></div>
+        <div>
+          <p>Com o logo já aprovado, o marrom ainda me incomodava. Pedi um comparativo com cinco opções aplicadas no logo, e não em quadradinhos soltos. Teste você também:</p>
+          <div class="opts" role="group" aria-label="Escolha um marrom"><button type="button" aria-pressed="false" data-cor="#6B4A3A" data-txt="O marrom do começo. Bonito, mas acinzentado: lembrava mais café com leite do que chocolate."><i style="background:#6B4A3A"></i>Cacau</button><button type="button" aria-pressed="false" data-cor="#6F3F26" data-txt="Mais quente e o mais claro dos cinco novos."><i style="background:#6F3F26"></i>Ao leite</button><button type="button" aria-pressed="false" data-cor="#5B311F" data-txt="O marrom de chocolate clássico."><i style="background:#5B311F"></i>Chocolate</button><button type="button" aria-pressed="true" data-cor="#592C24" data-txt="O escolhido. Puxa um pouco para o vermelho, por isso conversa com o rosa antigo."><i style="background:#592C24"></i>Trufa</button><button type="button" aria-pressed="false" data-cor="#472618" data-txt="Mais escuro e sofisticado."><i style="background:#472618"></i>Meio amargo</button><button type="button" aria-pressed="false" data-cor="#351812" data-txt="Quase preto. Não virou a cor principal, mas um tom parecido virou o fundo dos posts."><i style="background:#351812"></i>Amargo</button></div>
+          <p class="ans" id="marrom" aria-live="polite">O escolhido. Puxa um pouco para o vermelho, por isso conversa com o rosa antigo.</p>
+        </div>
+      </div>
+      <p style="font:600 clamp(18px,1.9vw,22px)/1.45 Poppins,sans-serif;max-width:44em;margin-top:28px">A troca também ajudou na leitura: o contraste do logo em baunilha passou de 6,8:1 para 10:1.</p>
+      <span class="tag t-pinkl" style="position:absolute;right:6%;top:-20px;rotate:-5deg">#592C24, Trufa</span>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="sistema">
+  <div class="wrap">
+    <div class="head2 reveal"><h2>Sistema visual</h2><p class="sec-desc">Seis cores com nome de ingrediente, duas fontes e uma moldura que aparece em tudo.</p></div>
+    <div class="sv">
+      <figure class="fig c12 reveal"><div class="pal"><div style="background:#592C24;color:#F7EDE0"><b>Trufa</b>#592C24</div><div style="background:#F7EDE0;color:#592C24"><b>Baunilha</b>#F7EDE0</div><div style="background:#E8C3BC;color:#592C24"><b>Rosa antigo</b>#E8C3BC</div><div style="background:#DBBD9C;color:#592C24"><b>Biscoito</b>#DBBD9C</div><div style="background:#C8CBAE;color:#592C24"><b>Pistache</b>#C8CBAE</div><div style="background:#B9835F;color:#201717"><b>Caramelo</b>#B9835F</div></div><figcaption>A trufa manda e as outras acompanham, uma ou duas por peça. O caramelo é só para detalhes.</figcaption></figure>
+      <figure class="fig c7 reveal"><button class="zoom" aria-label="Ampliar: Página do manual com a moldura, o lacinho e os desenhos em traço"><img src="mimo-man-elementos.webp" alt="Página do manual com a moldura, o lacinho e os desenhos em traço" width="1200" height="675" loading="lazy"></button><figcaption>A moldura de cantos recortados saiu do logo e virou a assinatura da marca: está nos posts, no site e nas embalagens. O lacinho separa título e texto.</figcaption></figure>
+      <figure class="fig c5 reveal"><button class="zoom" aria-label="Ampliar: Página do manual com as fontes Gloock e Jost"><img src="mimo-man-fontes.webp" alt="Página do manual com as fontes Gloock e Jost" width="1200" height="675" loading="lazy"></button><figcaption>Gloock para títulos, com cara de rótulo. Jost para textos e preços. As duas são gratuitas.</figcaption></figure>
+      <div class="card manual c5 reveal"><div><h3 style="color:var(--title)">Manual da marca · 19 páginas</h3><p style="margin-top:14px">Logo, respiro, fundos, erros comuns, cores, fontes, fotos, jeito de falar, Instagram, etiquetas, embalagens e site. Para a marca continuar igual mesmo sem designer por perto.</p></div><span class="n" data-count="19">19</span></div>
+      <figure class="fig c7 reveal"><div class="grid" style="grid-template-columns:1fr 1fr;gap:10px"><button class="zoom" aria-label="Ampliar: Capa do manual da Mimô"><img src="mimo-man-capa.webp" alt="Capa do manual da Mimô" width="1200" height="675" loading="lazy"></button><button class="zoom" aria-label="Ampliar: Página de cores do manual"><img src="mimo-man-cores.webp" alt="Página de cores do manual" width="1200" height="675" loading="lazy"></button><button class="zoom" aria-label="Ampliar: Página com o que evitar no logo"><img src="mimo-man-evite.webp" alt="Página com o que evitar no logo" width="1200" height="675" loading="lazy"></button><button class="zoom" aria-label="Ampliar: Página do jeito de falar da marca"><img src="mimo-man-voz.webp" alt="Página do jeito de falar da marca" width="1200" height="675" loading="lazy"></button></div><figcaption>O jeito de falar: como quem oferece um doce, com carinho, leveza e um pouco de graça. “Um pra você. Outro pra mim.”</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="etiquetas">
+  <div class="wrap">
+    <div class="head2 reveal"><h2>Etiquetas</h2><p class="sec-desc">A peça mais simples do projeto foi a que mais voltou para a mesa.</p></div>
+    <ol class="linha reveal"><li><div class="fig"><img src="mimo-et1.webp" alt="Etiqueta de validade, versão 1: a primeira" width="708" height="472" loading="lazy"></div><p><b>A primeira</b>Faixa marrom no topo. Achei que não era por aí.</p></li><li><div class="fig"><img src="mimo-et2.webp" alt="Etiqueta de validade, versão 2: a mais simples" width="708" height="472" loading="lazy"></div><p><b>A mais simples</b>Só linhas, sem faixa.</p></li><li><div class="fig"><img src="mimo-et3.webp" alt="Etiqueta de validade, versão 3: a centralizada" width="708" height="472" loading="lazy"></div><p><b>A centralizada</b>Pedi um espaço para escrever o produto.</p></li><li><div class="fig"><img src="mimo-et4.webp" alt="Etiqueta de validade, versão 4: a colorida" width="1000" height="666" loading="lazy"></div><p><b>A colorida</b>Cor chapada no fundo. Também não.</p></li><li><div class="fig"><img src="mimo-et-final.webp" alt="Etiqueta de validade, versão 5: a final" width="1000" height="667" loading="lazy"></div><p><b>A final</b>A faixa voltou, com logo, campos claros e sem o “lote”.</p></li></ol>
+    <div class="grid g2" style="margin-top:36px">
+      <div class="card reveal"><p class="big-lead">A ideia certa estava na primeira versão. Eu só soube disso depois de ver as outras três.</p><p>A faixa marrom dá presença à etiqueta mesmo pequena, com 6 × 4 cm. A folha A4 tem 18 etiquetas e dá para imprimir em casa. Ela não substitui o rótulo com ingredientes e alergênicos, e isso está avisado no manual.</p></div>
+      <figure class="fig reveal"><div class="marca" style="min-height:0"><img src="mimo-et-ig.webp" alt="Etiqueta marrom com Mimô e o usuário do Instagram" width="1000" height="333" loading="lazy" style="width:100%!important"></div><figcaption>A segunda etiqueta fecha a embalagem e leva para o Instagram: 6 × 2 cm, 36 por folha.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band glow-pink" id="instagram">
+  <div class="wrap">
+    <div class="head2 reveal"><h2>Instagram</h2><p class="sec-desc">Dezessete fotos dos doces, nove posts e muita coisa descartada.</p></div>
+    <div class="sv">
+      <figure class="fig c5 reveal"><div class="ad" id="ad"><img src="mimo-antes.webp" alt="Bombons de maracujá na foto original, com a luz azulada" width="1000" height="1250" loading="lazy"><img class="d" src="mimo-depois.webp" alt="A mesma foto tratada, com o branco neutro" width="1000" height="1250" loading="lazy"><em style="left:12px">Antes</em><em style="right:12px">Depois</em><input type="range" min="0" max="100" value="50" aria-label="Comparar a foto antes e depois do tratamento"></div><figcaption>Arraste para comparar. O branco estava azulado e o bombom parecia frio. O tratamento só corrige luz e cor: o doce continua o mesmo.</figcaption></figure>
+      <div class="card c7 reveal" style="align-self:center"><p class="big-lead">A primeira leva de posts era correta e sem graça: foto dentro da moldura e logo embaixo.</p><p>Gostei de três e pedi para ousar no resto. A regra que ficou: o doce é o protagonista, ocupando a tela inteira ou recortado sobre fundo liso, com um título curto que tenha alguma graça.</p><p>Duas ideias caíram inteiras: “Cadê a carolina que estava aqui?”, porque o recorte não tinha qualidade, e “Já nasceu presente”, de que eu simplesmente não gostei.</p></div>
+    </div>
+    <h3 style="color:var(--title);margin:56px 0 20px">Do descartado ao aprovado</h3>
+    <div class="grid g2"><figure class="fig reveal"><div class="par"><div><span>Antes</span><button class="zoom" aria-label="Ampliar o post descartado: Um pra você"><img src="mimo-post-um1.webp" alt="“Um pra você, o outro também” em volta do prato" width="640" height="800" loading="lazy"></button></div><div><span>Final</span><button class="zoom" aria-label="Ampliar o post aprovado: Um pra você"><img src="mimo-post-um2.webp" alt="“Um pra você. Outro pra mim.” no fundo marrom" width="640" height="800" loading="lazy"></button></div></div><figcaption>A frase original confundia. Ficou mais direta, e o fundo escuro fez o prato aparecer.</figcaption></figure><figure class="fig reveal"><div class="par"><div><span>Antes</span><button class="zoom" aria-label="Ampliar o post descartado: Só mais um"><img src="mimo-post-mais1.webp" alt="“Só mais um” repetido em fundo claro" width="640" height="800" loading="lazy"></button></div><div><span>Final</span><button class="zoom" aria-label="Ampliar o post aprovado: Só mais um"><img src="mimo-post-mais2.webp" alt="“Só mais uma mordida” com o cookie partido" width="640" height="800" loading="lazy"></button></div></div><figcaption>A ideia era boa e a execução não. Mudou a foto, o fundo e a frase.</figcaption></figure><figure class="fig reveal"><div class="par"><div><span>Antes</span><button class="zoom" aria-label="Ampliar o post descartado: Caramelo"><img src="mimo-post-car1.webp" alt="Foto dentro da moldura, sem título" width="640" height="800" loading="lazy"></button></div><div><span>Final</span><button class="zoom" aria-label="Ampliar o post aprovado: Caramelo"><img src="mimo-post-car2.webp" alt="A palavra “caramel” gigante, com o cookie no lugar do “o”" width="640" height="800" loading="lazy"></button></div></div><figcaption>De foto na moldura para o cookie virando a letra “o”. O meu preferido.</figcaption></figure><figure class="fig reveal"><div class="par"><div><span>Antes</span><button class="zoom" aria-label="Ampliar o post descartado: Maracujá"><img src="mimo-post-mar1.webp" alt="“O azedinho mais doce” sobre a foto" width="640" height="800" loading="lazy"></button></div><div><span>Final</span><button class="zoom" aria-label="Ampliar o post aprovado: Maracujá"><img src="mimo-post-mar2.webp" alt="“Doce por fora, azedinho por dentro” com o bombom em destaque" width="640" height="800" loading="lazy"></button></div></div><figcaption>O mais difícil: passou por várias versões até a frase e a imagem contarem a mesma história.</figcaption></figure></div>
+    <div class="sv" style="margin-top:36px;align-items:center">
+      <figure class="fig c7 reveal"><button class="zoom" aria-label="Ampliar: Os nove posts da Mimô em grade de três colunas"><img src="mimo-feed.webp" alt="Os nove posts da Mimô em grade de três colunas" width="1524" height="1899" loading="lazy"></button></figure>
+      <div class="bento b-pinkl c5 reveal"><h3>Pensado como perfil, não só como post</h3><p>Fundos claros e escuros se alternam, para o perfil não pesar. Todos têm a moldura, um título em Gloock e a assinatura com o @, então dá para reconhecer a Mimô mesmo quando alguém compartilha só um.</p></div>
+    </div>
+    <p style="margin-top:20px"><span class="ia"><b>Feito com IA</b>No post de maracujá, o bombom foi retrabalhado com IA para ganhar volume. Nos outros, os doces são os das fotos.</span></p>
+  </div>
+</section>
+
+<section class="band glow" id="site" style="--gx:50%;--gy:40%">
+  <div class="wrap">
+    <div class="head2 reveal"><span class="tag t-wine" style="rotate:-4deg">UX/UI</span><h2 style="margin-top:14px">Site</h2><p class="lede" style="margin-top:14px">A Mimô só faz sob encomenda e fecha tudo no WhatsApp. Então o site não precisava ser uma loja: precisava fazer a pessoa chegar na conversa com o pedido pronto.</p></div>
+    <div class="tabs" role="tablist" aria-label="Telas do site" data-tabs="mimo-screen">
+      <button role="tab" aria-selected="true" data-src="mimo-s-inicio.webp" data-alt="Início do site da Mimô com um cookie partido e o botão Montar encomenda">Início</button>
+      <button role="tab" aria-selected="false" data-src="mimo-s-cardapio.webp" data-alt="Cardápio com filtros e botões de quantidade">Cardápio</button>
+      <button role="tab" aria-selected="false" data-src="mimo-s-como.webp" data-alt="Três passos: monte, envie e combine">Como funciona</button>
+      <button role="tab" aria-selected="false" data-src="mimo-s-pedido.webp" data-alt="Formulário de encomenda com o resumo ao lado">Encomenda</button>
+    </div>
+    <div class="browser screen reveal" role="tabpanel" id="mimo-screen"><div class="bar"><i></i><i></i><i></i><span>mimô · confeitaria artesanal</span></div><img src="mimo-s-inicio.webp" alt="Início do site da Mimô com um cookie partido e o botão Montar encomenda" width="1440" height="900"></div>
+    <p class="small" style="margin:14px 0 44px">O site está pronto e testado, e ainda não foi ao ar.</p>
+    <div class="card reveal"><h3 style="color:var(--title);margin-bottom:26px">Decisões de UX</h3>
+      <div class="decs">
+        <article><h3>O pedido vira mensagem</h3><p>Doces, quantidades, data, entrega e recado chegam escritos no WhatsApp. Quem compra só aperta enviar.</p></article>
+        <article><h3>Sem preço, mas sem surpresa</h3><p>Os preços ainda não foram definidos. O site diz isso com clareza: o valor é confirmado na conversa e nada é cobrado ali.</p></article>
+        <article><h3>Só datas possíveis</h3><p>Como é tudo sob encomenda, o calendário não aceita pedido para hoje.</p></article>
+        <article><h3>Entrega em três cidades</h3><p>Em vez de campo aberto, uma lista com Matinhos, Guaratuba e Pontal. Ninguém monta o pedido para descobrir depois que não entregam.</p></article>
+        <article><h3>“É para presente”</h3><p>Uma caixinha abre o campo de recado para o cartão. É o nome da marca virando função.</p></article>
+        <article><h3>Doce sem foto não some</h3><p>Os que ainda não foram fotografados aparecem com desenho em traço, no mesmo estilo, até a foto chegar.</p></article>
+      </div>
+    </div>
+    <div class="card reveal" style="margin-top:20px"><h3 style="color:var(--title);margin-bottom:14px">O que a revisão mudou</h3><p style="max-width:52em">Com tudo pronto, voltei ao projeto com sete princípios de UX na mão, do contraste à recuperação de erros. O site passava no teste automático de acessibilidade, mas a leitura passo a passo mostrou outros problemas:</p>
+      <ul class="lista"><li><strong>Erro ao lado do campo.</strong> Antes, o aviso ficava só no fim da página. Agora cada campo explica o que falta, e a tela leva a pessoa até ele.</li><li><strong>Dá para desfazer.</strong> O resumo deixa mudar quantidades, tirar um doce e voltar atrás.</li><li><strong>Alergia tem pergunta própria.</strong> Estava escondida em um texto de exemplo. Agora chega em destaque na mensagem.</li><li><strong>Letras maiores fora da tela também.</strong> O @ dos posts cresceu para ser lido no celular, e a etiqueta ganhou letras de pelo menos 1 mm.</li></ul></div>
+    <div style="display:flex;flex-wrap:wrap;gap:40px;justify-content:center;margin-top:56px">
+      <div class="phone reveal"><img src="mimo-m-cardapio.webp" alt="Cardápio no celular, com a barra que mostra quantos doces já foram escolhidos" width="780" height="1548" loading="lazy"></div>
+      <div class="phone reveal"><img src="mimo-m-pedido.webp" alt="Formulário de encomenda no celular" width="780" height="1548" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="embalagens">
+  <div class="wrap">
+    <div class="head2 reveal"><h2>Embalagens</h2><p class="sec-desc">Marrom por fora, fita rosa, logo grande onde cabe e discreto onde precisa.</p></div>
+    <div class="sv">
+      <figure class="fig c6 reveal"><button class="zoom" aria-label="Ampliar: Caixa marrom com fita e laço rosa e o logo principal"><img src="mimo-caixa.webp" alt="Caixa marrom com fita e laço rosa e o logo principal" width="1100" height="886" loading="lazy"></button></figure><figure class="fig c6 reveal"><button class="zoom" aria-label="Ampliar: Sacola marrom com alças de cetim rosa e o logo centralizado"><img src="mimo-sacola.webp" alt="Sacola marrom com alças de cetim rosa e o logo centralizado" width="1100" height="886" loading="lazy"></button></figure><figure class="fig c3 reveal"><button class="zoom" aria-label="Ampliar: Tag clara com o logo horizontal e fita rosa"><img src="mimo-tag.webp" alt="Tag clara com o logo horizontal e fita rosa" width="1100" height="886" loading="lazy"></button></figure><figure class="fig c3 reveal"><button class="zoom" aria-label="Ampliar: Saquinho rosa fechado com etiqueta marrom"><img src="mimo-saquinho.webp" alt="Saquinho rosa fechado com etiqueta marrom" width="1100" height="886" loading="lazy"></button></figure><figure class="fig c3 reveal"><button class="zoom" aria-label="Ampliar: Cartão de presente, frente marrom e verso claro"><img src="mimo-cartao.webp" alt="Cartão de presente, frente marrom e verso claro" width="1100" height="886" loading="lazy"></button></figure><figure class="fig c3 reveal"><button class="zoom" aria-label="Ampliar: Caixa clara com faixa marrom"><img src="mimo-faixa.webp" alt="Caixa clara com faixa marrom" width="1100" height="886" loading="lazy"></button></figure>
+      <figure class="fig c6 reveal"><button class="zoom" aria-label="Ampliar a caixa lisa"><img src="mimo-caixa-lisa.webp" alt="A mesma caixa marrom com laço, sem logo" width="1100" height="886" loading="lazy"></button><figcaption>Como saiu da IA: a embalagem lisa.</figcaption></figure>
+      <div class="card c6 reveal" style="align-self:center"><h3 style="color:var(--title)">Como a foto foi feita</h3><p style="margin-top:14px">Gerador de imagem costuma errar letras. Por isso a IA fez só a caixa vazia, e o logo original entrou depois, seguindo a luz e a textura do papel.</p><p>O detalhe final foi de olho: na primeira foto do conjunto, a alça caída empurrava o logo para baixo. Pedi para centralizar, e a cena foi refeita com as alças para cima.</p></div>
+    </div>
+    <p style="margin-top:20px"><span class="ia"><b>Feito com IA</b>As embalagens são simulações para apresentar a marca. Ainda não foram produzidas.</span></p>
+  </div>
+</section>
+
+<section class="band" id="natal">
+  <div class="wrap">
+    <div class="head2 reveal"><h2>Natal</h2><p class="sec-desc">A primeira prova da marca: criar uma coleção de data sem perder a cara da Mimô.</p></div>
+    <div class="sv">
+      <div class="c7" style="display:grid;gap:20px;align-content:start"><figure class="fig reveal"><button class="zoom" aria-label="Ampliar: Caixa rosa com faixa marrom ilustrada e o texto Um mimo de Natal, entre galhos de pinheiro"><img src="mimo-natal.webp" alt="Caixa rosa com faixa marrom ilustrada e o texto Um mimo de Natal, entre galhos de pinheiro" width="1500" height="1208" loading="lazy"></button><figcaption>“Um mimo de Natal”: a caixa rosa ganha uma faixa de papel, e a marca continua a mesma.</figcaption></figure>
+        <div class="bento b-orange reveal"><h3>Dá para imprimir em casa</h3><p>Faltavam três dias para o Natal. Em vez de uma caixa nova, desenhamos uma faixa e uma tag em folha A4, que vestem a caixa que já existe.</p></div></div>
+      <div class="c5" style="display:grid;gap:20px;align-content:start">
+        <figure class="fig  reveal"><button class="zoom" aria-label="Ampliar: Faixa marrom com carolinas, cookies, laços, estrelas e raminhos em traço"><img src="mimo-natal-faixa.webp" alt="Faixa marrom com carolinas, cookies, laços, estrelas e raminhos em traço" width="1500" height="544" loading="lazy"></button><figcaption>A estampa mistura Natal com o cardápio: carolinas e cookies ao lado de bolas e estrelas.</figcaption></figure>
+        <figure class="fig  reveal"><button class="zoom" aria-label="Ampliar: Tags de Natal com espaço para De e Para"><img src="mimo-natal-tags.webp" alt="Tags de Natal com espaço para De e Para" width="1075" height="611" loading="lazy"></button><figcaption>Tags com “De” e “Para”.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="ia">
+  <div class="wrap">
+    <div class="head2 reveal"><h2>Eu e a IA</h2><p class="sec-desc">Este projeto foi feito em conversa com IA. Prefiro mostrar como.</p></div>
+    <div class="card reveal"><table class="quem"><thead><tr><th scope="col">Etapa</th><th scope="col">O que a IA fez</th><th scope="col">O que eu fiz</th></tr></thead><tbody>
+      <tr><th scope="row">Nome</th><td data-l="IA">Sugeriu listas por tema</td><td data-l="Eu">Dei os caminhos, descartei e escolhi Mimô</td></tr>
+      <tr><th scope="row">Logo e cores</th><td data-l="IA">Desenhou as propostas no Figma</td><td data-l="Eu">Defini o briefing, cortei 33 de 35 propostas e pedi um marrom mais chocolate</td></tr>
+      <tr><th scope="row">Fotos e posts</th><td data-l="IA">Tratou, recortou e montou as peças</td><td data-l="Eu">Reuni as fotos, aprovei, reprovei e refiz frases</td></tr>
+      <tr><th scope="row">Site</th><td data-l="IA">Escreveu o código e testou o fluxo</td><td data-l="Eu">Decidi o canal, o cardápio, as cidades e o que ainda não mostrar</td></tr>
+      <tr><th scope="row">Embalagens</th><td data-l="IA">Gerou as fotos e aplicou o logo</td><td data-l="Eu">Dirigi a estética e corrigi a composição</td></tr>
+    </tbody></table>
+    <p style="margin:24px 0 0">Ferramentas: Claude, Figma e Nano Banana.</p></div>
+  </div>
+</section>
+
+<section class="band" id="levo" style="padding-top:0">
+  <div class="wrap split">
+    <div class="reveal"><h2>O que eu levo</h2></div>
+    <div class="card reveal"><p class="big-lead">Dizer “não gostei” é fácil. O trabalho está em descobrir por quê e transformar isso no próximo pedido.</p>
+      <p>Com IA, fazer mais uma versão custa pouco. O que faz diferença é saber qual delas é a certa, quando insistir e quando parar. Na etiqueta, a resposta estava na primeira tentativa. No logo, precisei de oito alternativas para confiar na escolha que já tinha feito.</p>
+      <h3 style="font:600 20px/1.3 Poppins,sans-serif;text-transform:none;color:var(--title);margin:28px 0 12px">O que falta</h3>
+      <ul class="lista"><li>Colocar o site no ar, com a antecedência mínima das encomendas.</li><li>Testar o pedido com clientes de verdade e medir quantos chegam até o WhatsApp.</li><li>Fazer prova de cor e de tamanho das embalagens na gráfica.</li><li>Fotografar os doces novos e tirar os desenhos provisórios do cardápio.</li></ul></div>
+  </div>
+  <div class="wrap" style="margin-top:72px">
+    <a class="next b-pink reveal" href="harmonizai.html"><div><p class="small" style="color:#201717;text-transform:uppercase;letter-spacing:.06em">Próximo projeto</p><h2>HarmonizAI</h2><p style="margin-top:12px">Minha pesquisa de UX, em andamento, sobre o sommelier digital com IA de Marcos Nespolo: proto-persona, mapa da jornada e auditoria de concorrentes.</p><span class="btn ink" style="margin-top:10px">Ver estudo de caso</span></div><img src="harm-04.webp" alt="Mapa da jornada do projeto HarmonizAI" width="1600" height="900" loading="lazy"></a>
+  </div>
+</section>
+
+<section class="band glow contact" id="contato" style="--gx:28%;--gy:30%">
+  <div class="wrap">
+    <div><h2>Vamos conversar?</h2>
+      <div class="card" style="margin-top:28px"><p>Estou aberta a projetos como freelancer e a oportunidades em UX/UI e design de marca. Tem um negócio que precisa de uma marca com propósito? Me manda uma mensagem!</p>
+        <div class="mail-row"><span class="mail">analuizanespolo@gmail.com</span><button class="btn" type="button" data-copy="analuizanespolo@gmail.com">Copiar e-mail</button></div>
+        <div class="mail-row"><a class="btn li" href="https://www.linkedin.com/in/ananespolo-ux/" rel="noopener noreferrer">Mandar mensagem no LinkedIn</a></div>
+        <div class="mail-row"><a class="btn alt" href="mailto:analuizanespolo@gmail.com">Abrir no app de e-mail</a><a class="btn alt" href="https://www.linkedin.com/in/ananespolo-ux/" rel="noopener noreferrer">Ver meu perfil</a></div></div></div>
+    <div style="position:relative;min-height:340px"><img aria-hidden="true" class="st drag" src="s-ana-coracao.webp" alt="" style="width:min(100%,380px);left:50%;top:50%;margin:-170px 0 0 -190px"></div>
+  </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap"><span>© 2026 Analu Nespolo</span><span>Brand &amp; UX/UI Designer · Design com estratégia de negócio</span></div></footer>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="site.js"></script>
+<script src="case.js"></script>
+<script>
+{
+  // texto de cada rodada de logo
+  const ps = [...document.querySelectorAll('.passo')], tabs = [...document.querySelectorAll('[data-passo]')];
+  const sync = () => { const i = tabs.findIndex(t => t.getAttribute('aria-selected') === 'true'); ps.forEach((p, k) => p.classList.toggle('on', k === i)); };
+  tabs.forEach(t => new MutationObserver(sync).observe(t, { attributes: true, attributeFilter: ['aria-selected'] }));
+  // teste de marrons
+  const r = document.getElementById('rotulo'), a = document.getElementById('marrom'), bs = [...document.querySelectorAll('[data-cor]')];
+  bs.forEach(b => b.addEventListener('click', () => { bs.forEach(x => x.setAttribute('aria-pressed', x === b)); r.style.background = b.dataset.cor; a.textContent = b.dataset.txt; }));
+  // antes e depois
+  const ad = document.getElementById('ad'), inp = ad.querySelector('input');
+  inp.addEventListener('input', () => ad.style.setProperty('--p', inp.value + '%'));
+}
+</script>
+</body>
+</html>
