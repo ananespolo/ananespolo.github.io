@@ -24,15 +24,17 @@
 <link rel="stylesheet" href="site.css"><link rel="stylesheet" href="case.css">
 <script>document.documentElement.classList.add("js");try{const t=localStorage.getItem("tema");if(t==="light"||t==="dark")document.documentElement.dataset.tema=t}catch(e){}</script>
 </head>
-<body>
+<body id="topo">
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <div class="progress" aria-hidden="true"></div>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html">Analu Nespolo</a>
+    <nav class="nav" id="menu" aria-label="Principal">
+      <a href="index.html#projetos" aria-current="true">Projetos</a><a href="index.html#sobre">Sobre mim</a><a href="sobre.html">Minha história</a><a href="index.html#curriculo">Currículo</a><a class="btn" href="#contato">Fale comigo</a>
+    </nav>
     <button class="theme" type="button" aria-label="Trocar entre tema claro e escuro"><svg class="moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="currentColor"/></svg><svg class="sun" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
-    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
-    <nav class="nav" id="menu" aria-label="Principal"><a href="index.html#projetos">Projetos</a><a href="sobre.html">Minha história</a><a class="btn" href="#contato">Fale comigo</a></nav>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path class="fecha" d="M5 5l12 12M17 5 5 17" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path class="abre" d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
   </div>
 </header>
 
@@ -48,10 +50,10 @@
     </div>
     <p class="read">Leitura de uns 5 minutos.</p>
     <div class="facts">
-      <div class="bento b-orange"><h3>Cliente</h3><p>Luciana · Comida de mãe, marmitaria só delivery, em fase de abertura · Matinhos, PR</p></div>
-      <div class="bento b-pink"><h3>Meu papel</h3><p>Identidade visual, aplicações e site</p></div>
-      <div class="bento b-pinkl"><h3>Entregas</h3><p>Logo em 6 versões, paleta, tipografia, etiquetas, sacola, Instagram, cardápio, cartão e site</p></div>
-      <div class="bento b-wine"><h3>Ano</h3><p>2026</p></div>
+      <div class="bento b-orange"><h2>Cliente</h2><p>Luciana · Comida de mãe, marmitaria só delivery, em fase de abertura · Matinhos, PR</p></div>
+      <div class="bento b-pink"><h2>Meu papel</h2><p>Identidade visual, aplicações e site</p></div>
+      <div class="bento b-pinkl"><h2>Entregas</h2><p>Logo em 6 versões, paleta, tipografia, etiquetas, sacola, Instagram, cardápio, cartão e site</p></div>
+      <div class="bento b-wine"><h2>Ano</h2><p>2026</p></div>
     </div>
     <div class="cover">
       <div class="browser"><div class="bar"><i></i><i></i><i></i><span>luciana · comida de mãe</span></div><img src="luc-d-inicio.webp" alt="Página inicial do site da Luciana com o retrato ilustrado dela" width="1440" height="900"></div>
@@ -112,7 +114,7 @@
 .field{display:grid;gap:6px;margin-bottom:18px;max-width:460px}
 .field label{font-weight:600;font-size:15px}
 input[type=text],select{min-height:48px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:16px Poppins,sans-serif;padding:0 14px}
-input[type=text]:focus,select:focus{border-color:var(--pink);outline:none}
+input[type=text]:focus,select:focus{border-color:var(--pink)}
 </style>
 <section class="band" id="sistema">
   <div class="wrap">
@@ -158,7 +160,7 @@ input[type=text]:focus,select:focus{border-color:var(--pink);outline:none}
 .sizes label{display:grid;gap:2px;min-height:48px;padding:8px 16px;border-radius:16px;border:2px solid var(--line);background:var(--card);cursor:pointer;font-size:14px}
 .sizes input{position:absolute;opacity:0}
 .sizes label:has(input:checked){border-color:var(--wine);background:var(--pink-l);color:var(--wine)}
-.sizes label:has(input:focus-visible){outline:3px solid var(--pink);outline-offset:2px}
+.sizes label:has(input:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
 .note{background:#FFF8E9;color:#1F2C6B;border-radius:6px;padding:30px 28px;font:600 clamp(24px,2.6vw,32px)/1.35 Caveat,cursive;rotate:-2deg;box-shadow:0 20px 30px -16px rgb(32 23 23/.45);position:relative;
   background-image:repeating-linear-gradient(transparent 0 38px,#E9D9BC 38px 40px)}
 .note::before{content:"";position:absolute;top:-14px;left:50%;width:110px;height:28px;translate:-50% 0;background:rgb(252 192 145/.8);rotate:3deg}
@@ -250,12 +252,12 @@ input[type=text]:focus,select:focus{border-color:var(--pink);outline:none}
       <div class="card" style="margin-top:28px"><p>Estou aberta a projetos como freelancer e a oportunidades em UX/UI e design de marca. Tem um negócio que precisa de uma marca com propósito? Me manda uma mensagem!</p>
         <div class="mail-row"><span class="mail">analuizanespolo@gmail.com</span><button class="btn" type="button" data-copy="analuizanespolo@gmail.com">Copiar e-mail</button></div>
         <div class="mail-row"><a class="btn li" href="https://www.linkedin.com/in/ananespolo-ux/" rel="noopener noreferrer">Mandar mensagem no LinkedIn</a></div>
-        <div class="mail-row"><a class="btn alt" href="mailto:analuizanespolo@gmail.com">Abrir no app de e-mail</a><a class="btn alt" href="https://www.linkedin.com/in/ananespolo-ux/" rel="noopener noreferrer">Ver meu perfil</a></div></div></div>
+        <div class="mail-row"><a class="btn alt" href="mailto:analuizanespolo@gmail.com">Abrir no app de e-mail</a></div></div></div>
     <div style="position:relative;min-height:340px"><img aria-hidden="true" class="st drag" src="s-ana-coracao.webp" alt="" style="width:min(100%,380px);left:50%;top:50%;margin:-170px 0 0 -190px"></div>
   </div>
 </section>
 </main>
-<footer class="foot"><div class="wrap"><span>© 2026 Analu Nespolo</span><span>Brand &amp; UX/UI Designer · Design com estratégia de negócio</span></div></footer>
+<footer class="foot"><div class="wrap"><span>© 2026 Analu Nespolo</span><span><a href="#topo">Voltar ao topo</a></span><span>Brand &amp; UX/UI Designer · Design com estratégia de negócio</span></div></footer>
 <div class="toast" role="status" aria-live="polite"></div>
 <script src="site.js"></script>
 <script src="case.js"></script>

@@ -24,15 +24,17 @@
 <link rel="stylesheet" href="site.css"><link rel="stylesheet" href="case.css">
 <script>document.documentElement.classList.add("js");try{const t=localStorage.getItem("tema");if(t==="light"||t==="dark")document.documentElement.dataset.tema=t}catch(e){}</script>
 </head>
-<body>
+<body id="topo">
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <div class="progress" aria-hidden="true"></div>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html">Analu Nespolo</a>
+    <nav class="nav" id="menu" aria-label="Principal">
+      <a href="index.html#projetos">Projetos</a><a href="index.html#sobre">Sobre mim</a><a href="sobre.html" aria-current="page">Minha história</a><a href="index.html#curriculo">Currículo</a><a class="btn" href="#contato">Fale comigo</a>
+    </nav>
     <button class="theme" type="button" aria-label="Trocar entre tema claro e escuro"><svg class="moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="currentColor"/></svg><svg class="sun" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
-    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
-    <nav class="nav" id="menu" aria-label="Principal"><a href="index.html#projetos">Projetos</a><a href="sobre.html" aria-current="page">Minha história</a><a href="index.html#curriculo">Currículo</a><a class="btn" href="#contato">Fale comigo</a></nav>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path class="fecha" d="M5 5l12 12M17 5 5 17" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path class="abre" d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
   </div>
 </header>
 
@@ -149,12 +151,12 @@
       <div class="card" style="margin-top:28px"><p>Agora que você me conhece um pouco mais, me conta sobre você! Estou aberta a projetos como freelancer e a oportunidades em UX/UI e design de marca.</p>
         <div class="mail-row"><span class="mail">analuizanespolo@gmail.com</span><button class="btn" type="button" data-copy="analuizanespolo@gmail.com">Copiar e-mail</button></div>
         <div class="mail-row"><a class="btn li" href="https://www.linkedin.com/in/ananespolo-ux/" rel="noopener noreferrer">Mandar mensagem no LinkedIn</a></div>
-        <div class="mail-row"><a class="btn alt" href="index.html#projetos">Ver meus projetos</a><a class="btn alt" href="https://www.linkedin.com/in/ananespolo-ux/" rel="noopener noreferrer">Ver meu perfil</a></div></div></div>
+        <div class="mail-row"><a class="btn alt" href="index.html#projetos">Ver meus projetos</a></div></div></div>
     <div style="position:relative;min-height:340px"><img aria-hidden="true" class="st drag" src="s-ana-oval.webp" alt="" style="width:min(80%,300px);left:50%;top:50%;margin:-180px 0 0 -150px"></div>
   </div>
 </section>
 </main>
-<footer class="foot"><div class="wrap"><span>© 2026 Analu Nespolo</span><span>Brand &amp; UX/UI Designer · Design com estratégia de negócio</span></div></footer>
+<footer class="foot"><div class="wrap"><span>© 2026 Analu Nespolo</span><span><a href="#topo">Voltar ao topo</a></span><span>Brand &amp; UX/UI Designer · Design com estratégia de negócio</span></div></footer>
 <div class="toast" role="status" aria-live="polite"></div>
 <script src="site.js"></script>
 <script>

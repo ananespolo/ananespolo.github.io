@@ -12,14 +12,17 @@
   };
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
-  // menu no celular
+  // menu no celular: fecha no X, no Esc, ao tocar fora ou ao sair com o Tab
   const mb = $('.menu-btn'), nav = $('.nav');
-  mb?.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
-    mb.setAttribute('aria-expanded', open);
-  });
-  nav?.addEventListener('click', e => { if (e.target.closest('a')) { nav.classList.remove('open'); mb?.setAttribute('aria-expanded', 'false'); } });
-  addEventListener('keydown', e => { if (e.key === 'Escape' && nav?.classList.contains('open')) { nav.classList.remove('open'); mb.setAttribute('aria-expanded', 'false'); mb.focus(); } });
+  const menu = open => { nav.classList.toggle('open', open); mb.setAttribute('aria-expanded', open); mb.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu'); };
+  if (mb && nav) {
+    const isOpen = () => nav.classList.contains('open');
+    mb.addEventListener('click', e => { menu(!isOpen()); if (isOpen() && e.detail === 0) $('a', nav).focus(); });
+    nav.addEventListener('click', e => { if (e.target.closest('a')) menu(false); });
+    document.addEventListener('pointerdown', e => { if (isOpen() && !e.target.closest('.nav,.menu-btn')) menu(false); });
+    nav.addEventListener('focusout', e => { if (isOpen() && e.relatedTarget && !e.relatedTarget.closest('.nav,.menu-btn')) menu(false); });
+    addEventListener('keydown', e => { if (e.key === 'Escape' && isOpen()) { menu(false); mb.focus(); } });
+  }
 
   // aparecer ao rolar
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
@@ -28,19 +31,19 @@
   // seção ativa no menu
   const links = $$('.nav a[href^="#"], .toc a');
   const secIO = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) links.forEach(a => a.toggleAttribute('aria-current', a.getAttribute('href') === '#' + e.target.id));
+    if (e.isIntersecting) links.forEach(a => a.getAttribute('href') === '#' + e.target.id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
   }), { rootMargin: '-45% 0px -50% 0px' });
   links.forEach(a => { const s = $(a.getAttribute('href')); if (s) secIO.observe(s); });
 
   // aviso rápido (toast)
   const toast = $('.toast');
   let tt;
-  window.say = msg => { if (!toast) return; toast.textContent = msg; toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('show'), 2400); };
+  window.say = (msg, ms = 4000) => { if (!toast) return; toast.classList.add('show'); toast.textContent = msg; clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('show'), ms); };
 
   // copiar e-mail
   $$('[data-copy]').forEach(b => b.addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(b.dataset.copy); say('E-mail copiado! Agora é só colar.'); }
-    catch { say('Não deu pra copiar. O e-mail é ' + b.dataset.copy); }
+    catch { say('Não deu pra copiar. O e-mail é ' + b.dataset.copy, 9000); }
   }));
 
   // stickers arrastáveis (mouse, toque e teclado)
@@ -78,15 +81,21 @@
   if (zooms.length) {
     const lb = document.createElement('div');
     lb.className = 'lb'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true'); lb.setAttribute('aria-label', 'Imagem ampliada');
-    lb.innerHTML = '<div><img alt=""><p></p></div><button class="round x" aria-label="Fechar">✕</button><button class="round nv prev" aria-label="Imagem anterior">‹</button><button class="round nv next" aria-label="Próxima imagem">›</button>';
+    lb.innerHTML = '<div><img alt=""><p aria-live="polite"></p></div><button class="round x" aria-label="Fechar">✕</button><button class="round nv prev" aria-label="Imagem anterior">‹</button><button class="round nv next" aria-label="Próxima imagem">›</button>';
     document.body.append(lb);
     let i = 0, last;
-    const show = n => { i = (n + zooms.length) % zooms.length; const im = zooms[i].querySelector('img'); $('img', lb).src = im.src; $('img', lb).alt = im.alt; $('p', lb).textContent = zooms[i].closest('figure')?.querySelector('figcaption')?.textContent || im.alt; };
-    const close = () => { lb.classList.remove('open'); last?.focus(); };
-    zooms.forEach((z, n) => z.addEventListener('click', () => { last = z; show(n); lb.classList.add('open'); $('.x', lb).focus(); }));
-    $('.x', lb).onclick = close; $('.prev', lb).onclick = () => show(i - 1); $('.next', lb).onclick = () => show(i + 1);
+    const show = n => { i = (n + zooms.length) % zooms.length; const im = zooms[i].querySelector('img'); $('img', lb).src = im.src; $('img', lb).alt = im.alt; $('p', lb).textContent = (zooms.length > 1 ? `${i + 1} de ${zooms.length} · ` : '') + ((zooms[i].closest('figure')?.querySelectorAll('.zoom').length === 1 && zooms[i].closest('figure').querySelector('figcaption')?.textContent) || im.alt); };
+    const rest = [...document.body.children].filter(e => e !== lb && e.tagName !== 'SCRIPT');
+    const hold = on => { rest.forEach(e => e.inert = on); document.documentElement.classList.toggle('trava', on); };
+    const close = () => { lb.classList.remove('open'); hold(false); last?.focus({ preventScroll: true }); };
+    if (zooms.length < 2) $$('.nv', lb).forEach(b => b.remove());
+    zooms.forEach((z, n) => z.addEventListener('click', () => { last = z; show(n); lb.classList.add('open'); hold(true); $('.x', lb).focus(); }));
+    $('.x', lb).onclick = close; if ($('.nv', lb)) { $('.prev', lb).onclick = () => show(i - 1); $('.next', lb).onclick = () => show(i + 1); }
     lb.addEventListener('click', e => { if (e.target === lb) close(); });
-    addEventListener('keydown', e => { if (!lb.classList.contains('open')) return; if (e.key === 'Escape') close(); if (e.key === 'ArrowLeft') show(i - 1); if (e.key === 'ArrowRight') show(i + 1); });
+    addEventListener('keydown', e => {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Tab') { const f = $$('button', lb), k = f.indexOf(document.activeElement); e.preventDefault(); f[(k + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); }
+      if (e.key === 'Escape') close(); if (e.key === 'ArrowLeft') show(i - 1); if (e.key === 'ArrowRight') show(i + 1); });
   }
 
   // carrosséis: botões e setas

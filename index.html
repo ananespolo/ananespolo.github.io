@@ -25,18 +25,18 @@
 <link rel="stylesheet" href="site.css">
 <script>document.documentElement.classList.add("js");try{const t=localStorage.getItem("tema");if(t==="light"||t==="dark")document.documentElement.dataset.tema=t}catch(e){}</script>
 </head>
-<body>
+<body id="topo">
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <div class="progress" aria-hidden="true"></div>
 
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html">Analu Nespolo</a>
-    <button class="theme" type="button" aria-label="Trocar entre tema claro e escuro"><svg class="moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="currentColor"/></svg><svg class="sun" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
-    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
     <nav class="nav" id="menu" aria-label="Principal">
       <a href="#projetos">Projetos</a><a href="#sobre">Sobre mim</a><a href="sobre.html">Minha história</a><a href="#curriculo">Currículo</a><a class="btn" href="#contato">Fale comigo</a>
     </nav>
+    <button class="theme" type="button" aria-label="Trocar entre tema claro e escuro"><svg class="moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="currentColor"/></svg><svg class="sun" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path class="fecha" d="M5 5l12 12M17 5 5 17" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path class="abre" d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
   </div>
 </header>
 
@@ -46,14 +46,14 @@
 .hero{margin-top:-72px;padding-top:72px;min-height:min(100svh,920px);display:grid;place-items:center;overflow:hidden}
 .hero .wrap{text-align:center;position:relative;z-index:2;padding-block:80px 120px}
 .hero .big{font:700 clamp(60px,17vw,240px)/.9 Oswald,Impact,sans-serif;text-transform:uppercase;color:var(--acc);margin:0}
-.hero h1{font:500 clamp(16px,2vw,22px)/1.4 Poppins,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);margin:10px 0 26px}
+.hero h1{font:600 clamp(18px,2.2vw,26px)/1.4 Poppins,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);margin:10px 0 26px}
 .hero .avail{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;list-style:none;padding:0;margin:0 auto 28px;max-width:44em}
 .hero .avail li{border:1.5px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px;font-size:14px}
-@media(max-width:700px){.hero .avail{gap:6px}.hero .avail li{font-size:13px;padding:5px 11px}}
+@media(max-width:700px){.hero .avail{gap:6px}.hero .avail li{padding:5px 11px}}
 @media(max-width:700px){.hero .wrap{padding-bottom:230px}.hero .st{width:var(--sm)!important;left:var(--l,auto)!important;right:var(--rr,auto)!important;top:var(--t,auto)!important;bottom:var(--b,auto)!important}.about .tags{height:auto;display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.about .tags .tag{position:static!important}}
 .hero .lede{margin:0 auto 30px}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-.hint{display:inline-flex;gap:10px;align-items:center;margin-top:34px;font-size:14px;color:var(--mute)}
+.hint{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:0 10px;align-items:center;margin-top:34px;font-size:14px;color:var(--mute)}
 .hint button{background:none;border:0;color:var(--acc);font:600 14px Poppins,sans-serif;text-decoration:underline;cursor:pointer;min-height:44px}
 </style>
 <section class="hero" data-play aria-label="Apresentação">
@@ -143,7 +143,7 @@
     <div class="reveal">
       <h2>Sobre mim</h2>
       <div class="tags" aria-hidden="true">
-        <span class="tag t-pinkl" style="left:min(50%,420px);top:-178px;rotate:-5deg">UI/UX</span>
+        <span class="tag t-pinkl" style="left:min(50%,420px);top:-178px;rotate:-5deg">UX/UI</span>
         <span class="tag t-pink" style="left:2%;top:-14px;rotate:4deg">Design</span>
         <span class="tag t-wine" style="right:4%;top:4px;rotate:-4deg">Criatividade</span>
       </div>
@@ -170,7 +170,8 @@
 .cv .photo img{border-radius:40px;width:100%;aspect-ratio:21/8;object-fit:cover;box-shadow:var(--shadow)}
 .cv .items{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(14px,2vw,24px)}
 .cv dl{margin:0}.cv dt{font-weight:600;line-height:1.35}.cv dd{margin:2px 0 14px;font-size:14px}
-.cv .full{grid-column:1/-1}
+.cv .full{grid-column:1/-1}.cv .contato-cv a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+.cv h2{margin-bottom:clamp(8px,2vw,20px)}
 .cv .items{align-content:start}
 .cv .contato-cv dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:4px 24px}.cv .contato-cv dd{margin-bottom:8px}
 .cv .b-wine .chips{margin-bottom:16px}.cv .b-wine h4{margin:0 0 8px;font-size:16px}
@@ -178,8 +179,8 @@
 @media(max-width:860px){.cv .photo img{aspect-ratio:4/3}.cv .items{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band cv" id="curriculo" aria-labelledby="cv-t">
-  <h2 id="cv-t" class="wrap" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Currículo</h2>
   <div class="wrap">
+    <h2 id="cv-t" class="reveal">Currículo</h2>
     <div class="photo reveal"><img src="foto-4.webp" alt="Analu de óculos e blusa azul-marinho, olhando para baixo e sorrindo, com a água ao fundo" width="1600" height="1070" loading="lazy" style="object-position:50% 38%"></div>
     <div class="items">
       <article class="bento b-orange reveal"><h3>Educação</h3><dl>
@@ -189,7 +190,7 @@
         <dt>Inglês · Rockfeller Language Center</dt><dd>2026</dd></dl></article>
       <article class="bento b-pink reveal"><h3>Experiência</h3><dl>
         <dt>Ananesp · Brand &amp; UX/UI Design</dt><dd>Dezembro de 2026 até hoje</dd>
-        <dt>O Farol e Luciana · Comida de mãe</dt><dd>Identidade visual, manual da marca e sites · 2026</dd>
+        <dt>O Farol, Luciana · Comida de mãe e Mimô</dt><dd>Identidade visual, manual da marca e sites · 2026</dd>
         <dt>HarmonizAI · projeto do Google UX Design</dt><dd>Pesquisa de UX sobre o site de Marcos Nespolo: proto-persona, mapa da jornada e auditoria competitiva · em andamento</dd>
         <dt>Atendimento e gestão documental</dt><dd>Registro de Imóveis de Guaratuba e de Matinhos · 2024 a 2025. Jornada do cliente, fluxos e linguagem simples</dd></dl></article>
       <article class="bento b-wine reveal full"><h3>Skills, apps e idiomas</h3>
@@ -200,8 +201,8 @@
       <article class="bento b-pinkl reveal full contato-cv"><h3>Contato e disponibilidade</h3><dl>
         <div><dt>Procuro</dt><dd>Vagas de UX/UI e brand designer júnior, e freelas para pequenas marcas</dd></div>
         <div><dt>Como trabalho</dt><dd>Remoto, no horário de Brasília · disponível para começar já</dd></div>
-        <div><dt>analuizanespolo@gmail.com</dt><dd>E-mail</dd></div>
-        <div><dt><a href="https://www.linkedin.com/in/ananespolo-ux/" rel="noopener noreferrer">linkedin.com/in/ananespolo-ux</a></dt><dd>LinkedIn</dd></div></dl></article>
+        <div><dt>E-mail</dt><dd><a href="mailto:analuizanespolo@gmail.com">analuizanespolo@gmail.com</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/ananespolo-ux/" rel="noopener noreferrer">linkedin.com/in/ananespolo-ux</a></dd></div></dl></article>
     </div>
   </div>
 </section>
@@ -209,8 +210,6 @@
 <!-- IA -->
 <style>
 .ai .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:36px}
-.ai .tool{transition:transform .25s;cursor:default}.ai .tool:hover{transform:translateY(-6px) rotate(-1.5deg)}
-.ai .tool:nth-child(even):hover{transform:translateY(-6px) rotate(1.5deg)}
 @media(max-width:860px){.ai .head{grid-template-columns:1fr}}
 </style>
 <section class="band ai" aria-labelledby="ia-t">
@@ -235,7 +234,7 @@
         <p>Estou aberta a projetos como freelancer e a oportunidades em UX/UI e design de marca. Tem um negócio que precisa de uma marca com propósito? Me manda uma mensagem!</p>
         <div class="mail-row"><span class="mail">analuizanespolo@gmail.com</span><button class="btn" type="button" data-copy="analuizanespolo@gmail.com">Copiar e-mail</button></div>
         <div class="mail-row"><a class="btn li" href="https://www.linkedin.com/in/ananespolo-ux/" rel="noopener noreferrer">Mandar mensagem no LinkedIn</a></div>
-        <div class="mail-row"><a class="btn alt" href="mailto:analuizanespolo@gmail.com">Abrir no app de e-mail</a><a class="btn alt" href="https://www.linkedin.com/in/ananespolo-ux/" rel="noopener noreferrer">Ver meu perfil</a></div>
+        <div class="mail-row"><a class="btn alt" href="mailto:analuizanespolo@gmail.com">Abrir no app de e-mail</a></div>
       </div>
     </div>
     <div style="position:relative;min-height:340px" class="reveal">
@@ -247,7 +246,7 @@
 </section>
 </main>
 
-<footer class="foot"><div class="wrap"><span>© 2026 Analu Nespolo</span><span>Brand &amp; UX/UI Designer · Design com estratégia de negócio</span></div></footer>
+<footer class="foot"><div class="wrap"><span>© 2026 Analu Nespolo</span><span><a href="#topo">Voltar ao topo</a></span><span>Brand &amp; UX/UI Designer · Design com estratégia de negócio</span></div></footer>
 <div class="toast" role="status" aria-live="polite"></div>
 <script src="site.js"></script>
 </body>

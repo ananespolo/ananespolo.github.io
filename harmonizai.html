@@ -24,26 +24,27 @@
 <link rel="stylesheet" href="site.css"><link rel="stylesheet" href="case.css">
 <script>document.documentElement.classList.add("js");try{const t=localStorage.getItem("tema");if(t==="light"||t==="dark")document.documentElement.dataset.tema=t}catch(e){}</script>
 </head>
-<body>
+<body id="topo">
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <div class="progress" aria-hidden="true"></div>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html">Analu Nespolo</a>
+    <nav class="nav" id="menu" aria-label="Principal">
+      <a href="index.html#projetos" aria-current="true">Projetos</a><a href="index.html#sobre">Sobre mim</a><a href="sobre.html">Minha história</a><a href="index.html#curriculo">Currículo</a><a class="btn" href="#contato">Fale comigo</a>
+    </nav>
     <button class="theme" type="button" aria-label="Trocar entre tema claro e escuro"><svg class="moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="currentColor"/></svg><svg class="sun" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
-    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
-    <nav class="nav" id="menu" aria-label="Principal"><a href="index.html#projetos">Projetos</a><a href="sobre.html">Minha história</a><a class="btn" href="#contato">Fale comigo</a></nav>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path class="fecha" d="M5 5l12 12M17 5 5 17" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path class="abre" d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
   </div>
 </header>
 
-<main id="conteudo">
 <main id="conteudo">
 <style>
 .journey .steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:0 0 18px}
 .journey .steps button{width:100%;min-height:96px;text-align:left;border:2px solid var(--ink);border-radius:22px;background:transparent;color:var(--ink);font:600 15px/1.3 Poppins,sans-serif;padding:14px;cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;gap:8px;transition:transform .2s}
 .journey .steps button:hover{transform:translateY(-3px)}
 .journey .steps button[aria-selected=true]{background:var(--ink);color:var(--bg)}
-.journey .steps small{font:500 13px Poppins,sans-serif;opacity:.8}
+.journey .steps small{font:500 14px Poppins,sans-serif;opacity:.8}
 .journey .panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
 .journey .panel ol{margin:0;padding-left:1.2em}.journey .panel li{margin-bottom:4px}
 .mood{display:flex;align-items:center;gap:10px;margin:8px 0 0}
@@ -68,10 +69,10 @@
     </div>
     <p class="read"><span class="status">Em andamento · fase de empatia e definição</span> · Leitura de uns 4 minutos.</p>
     <div class="facts">
-      <div class="bento b-orange"><h3>Produto</h3><p>HarmonizAI, sommelier digital com IA. Site criado por <a href="https://www.linkedin.com/in/marcosnespolo/" rel="noopener noreferrer">Marcos Nespolo</a>, engenheiro de software sênior na VTEX</p></div>
-      <div class="bento b-pink"><h3>Meu papel</h3><p>Pesquisa de UX sobre o site, do problema à auditoria competitiva. O site e o código não são meus</p></div>
-      <div class="bento b-pinkl"><h3>Entregas até aqui</h3><p>Proto-persona, história do usuário, mapa da jornada, definição do problema, hipótese, objetivo e auditoria competitiva</p></div>
-      <div class="bento b-wine"><h3>Contexto</h3><p>Google UX Design Certificate · curso Start the UX Design Process (Coursera) · 2026</p></div>
+      <div class="bento b-orange"><h2>Produto</h2><p>HarmonizAI, sommelier digital com IA. Site criado por <a href="https://www.linkedin.com/in/marcosnespolo/" rel="noopener noreferrer">Marcos Nespolo</a>, engenheiro de software sênior na VTEX</p></div>
+      <div class="bento b-pink"><h2>Meu papel</h2><p>Pesquisa de UX sobre o site, do problema à auditoria competitiva. O site e o código não são meus</p></div>
+      <div class="bento b-pinkl"><h2>Entregas até aqui</h2><p>Proto-persona, história do usuário, mapa da jornada, definição do problema, hipótese, objetivo e auditoria competitiva</p></div>
+      <div class="bento b-wine"><h2>Contexto</h2><p>Google UX Design Certificate · curso Start the UX Design Process (Coursera) · 2026</p></div>
     </div>
     <div class="cover">
       <button class="zoom" aria-label="Ampliar o mapa da jornada"><img src="harm-04.webp" alt="Mapa da jornada da proto-persona Mateus em cinco etapas, com tarefas, emoções e melhorias em cada uma" width="1600" height="900" style="border-radius:40px;box-shadow:var(--shadow);width:100%"></button>
@@ -122,13 +123,13 @@
     <div class="head2 reveal"><h2>Mapa da jornada</h2><p class="sec-desc">O caminho do Mateus, do lembrete do encontro à decisão. Toque em cada etapa.</p></div>
     <div class="reveal">
       <ol class="steps" role="tablist" aria-label="Etapas da jornada">
-        <li><button role="tab" type="button" data-i="0" aria-selected="true">1. Receber o lembrete<small>Espanto</small></button></li>
-        <li><button role="tab" type="button" data-i="1" aria-selected="false">2. Buscar a harmonização<small>Ansiedade</small></button></li>
-        <li><button role="tab" type="button" data-i="2" aria-selected="false">3. Ver as sugestões<small>Alívio</small></button></li>
-        <li><button role="tab" type="button" data-i="3" aria-selected="false">4. Tentar comparar<small>Confusão</small></button></li>
-        <li><button role="tab" type="button" data-i="4" aria-selected="false">5. Tomar uma decisão<small>Frustração</small></button></li>
+        <li role="presentation"><button role="tab" type="button" data-i="0" aria-selected="true">1. Receber o lembrete<small>Espanto</small></button></li>
+        <li role="presentation"><button role="tab" type="button" data-i="1" aria-selected="false">2. Buscar a harmonização<small>Ansiedade</small></button></li>
+        <li role="presentation"><button role="tab" type="button" data-i="2" aria-selected="false">3. Ver as sugestões<small>Alívio</small></button></li>
+        <li role="presentation"><button role="tab" type="button" data-i="3" aria-selected="false">4. Tentar comparar<small>Confusão</small></button></li>
+        <li role="presentation"><button role="tab" type="button" data-i="4" aria-selected="false">5. Tomar uma decisão<small>Frustração</small></button></li>
       </ol>
-      <div class="panel" id="jpanel" role="tabpanel" aria-live="polite">
+      <div class="panel" id="jpanel" role="tabpanel" aria-label="Detalhes da etapa" aria-live="polite">
         <div class="card"><h3 style="font:600 18px Poppins,sans-serif;text-transform:none;color:var(--title);margin-bottom:10px">Tarefas</h3><ol id="jtasks"><li>Ler a notificação</li><li>Conferir o horário do encontro</li><li>Abrir o navegador para buscar ajuda</li></ol></div>
         <div class="card"><h3 style="font:600 18px Poppins,sans-serif;text-transform:none;color:var(--title);margin-bottom:10px">Emoção</h3><p id="jmood" style="margin:0">Espanto</p><div class="mood" aria-hidden="true"><i><span id="jbar" style="width:40%"></span></i></div></div>
         <div class="card"><h3 style="font:600 18px Poppins,sans-serif;text-transform:none;color:var(--title);margin-bottom:10px">Melhoria</h3><p id="jfix" style="margin:0">Otimizar o site para aparecer nas primeiras buscas rápidas (SEO).</p></div>
@@ -195,12 +196,12 @@
       <div class="card" style="margin-top:28px"><p>Estou aberta a projetos como freelancer e a oportunidades em UX/UI e design de marca. Tem um negócio que precisa de uma marca com propósito? Me manda uma mensagem!</p>
         <div class="mail-row"><span class="mail">analuizanespolo@gmail.com</span><button class="btn" type="button" data-copy="analuizanespolo@gmail.com">Copiar e-mail</button></div>
         <div class="mail-row"><a class="btn li" href="https://www.linkedin.com/in/ananespolo-ux/" rel="noopener noreferrer">Mandar mensagem no LinkedIn</a></div>
-        <div class="mail-row"><a class="btn alt" href="mailto:analuizanespolo@gmail.com">Abrir no app de e-mail</a><a class="btn alt" href="https://www.linkedin.com/in/ananespolo-ux/" rel="noopener noreferrer">Ver meu perfil</a></div></div></div>
+        <div class="mail-row"><a class="btn alt" href="mailto:analuizanespolo@gmail.com">Abrir no app de e-mail</a></div></div></div>
     <div style="position:relative;min-height:340px"><img aria-hidden="true" class="st drag" src="s-ana-coracao.webp" alt="" style="width:min(100%,380px);left:50%;top:50%;margin:-170px 0 0 -190px"></div>
   </div>
 </section>
 </main>
-<footer class="foot"><div class="wrap"><span>© 2026 Analu Nespolo</span><span>Brand &amp; UX/UI Designer · Design com estratégia de negócio</span></div></footer>
+<footer class="foot"><div class="wrap"><span>© 2026 Analu Nespolo</span><span><a href="#topo">Voltar ao topo</a></span><span>Brand &amp; UX/UI Designer · Design com estratégia de negócio</span></div></footer>
 <div class="toast" role="status" aria-live="polite"></div>
 <script src="site.js"></script>
 <script src="case.js"></script>
