@@ -126,6 +126,27 @@
   </div>
 </section>
 
+<style>
+.quote .card{position:relative;margin:0;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+.quote .q{font:700 120px/.6 Oswald,sans-serif;color:var(--acc);height:56px;display:block}
+.quote .main{font:600 clamp(20px,2.3vw,28px)/1.4 Poppins,sans-serif;margin:0}
+.quote .who{display:flex;align-items:center;gap:12px;margin-top:22px}
+.quote .who b{display:grid;place-items:center;flex:none;width:48px;height:48px;line-height:1;border-radius:50%;background:var(--wine);color:#fff;font:700 22px Oswald,sans-serif}
+.quote .more blockquote{margin:0;padding-left:16px;border-left:3px solid var(--acc)}
+.quote .more p{margin:0}
+@media(max-width:860px){.quote .card{grid-template-columns:1fr}}
+</style>
+<section class="band glow-pink quote" id="depoimento" aria-labelledby="dep-t">
+  <div class="wrap"><figure class="card reveal">
+    <span class="tag t-wine" style="position:absolute;top:-20px;left:32px;rotate:-4deg" id="dep-t">Depoimento do cliente</span>
+    <div><span class="q" aria-hidden="true">“</span><blockquote class="main">Tu fez tudo tão perfeitinho, redondo, com site, Maps, uma experiência de usuário super imersiva no site. Isso sem nem estar com o negócio finalizado pra abrir.</blockquote>
+      <figcaption class="who"><b aria-hidden="true">V</b><span><strong>Vinicius Scofano</strong><br><span class="mute">Dono da Cafeteria O Farol</span></span></figcaption></div>
+    <div class="more"><blockquote><p>Você é muito boa no que faz, de verdade mesmo. Eu presto muita atenção nessas coisas porque eu sou bem chato e crítico.</p></blockquote>
+      <p class="small mute" style="margin:22px 0 8px">O que mudou para o café</p>
+      <blockquote><p>Deu uma ferramenta indispensável para qualquer empresa, que é uma presença humana em um território virtual.</p></blockquote></div>
+  </figure></div>
+</section>
+
 <!-- SOBRE MIM -->
 <style>
 .about{--gx:22%;--gy:22%}
